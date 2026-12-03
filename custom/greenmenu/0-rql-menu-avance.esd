@@ -1,0 +1,22 @@
+screen RQL_avance RQL_menu
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/util_reboot.sh"
+    label   "Redemarrer l'autoradio"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_diagnostic.sh"
+    label   "Enregistrer un diagnostic sur la carte SD (sans donnees personnelles)"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   ""
+    poll    0
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_desactiver.sh"
+    label   "Desactiver le CarPlay cockpit"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_tout_desinstaller.sh"
+    label   "TOUT DESINSTALLER (CarPlay cockpit et menu RQL, retour d'origine)"

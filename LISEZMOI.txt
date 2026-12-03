@@ -1,0 +1,52 @@
+RQL - CarPlay sur le Virtual Cockpit (VW Polo AW, MIB2 Standard)
+================================================================
+
+Tout est dans ce paquet : la MIB STD2 Toolbox et RQL. Une seule carte SD.
+
+Discord : https://discord.gg/gAr964KJsX
+  Une question ? Le mieux est de passer par le Discord.
+  Je fais aussi des scripts personnalises (payants) pour le CarPlay ou tout autre script :
+  demande sur le Discord.
+
+Videos de l'installation :
+  Etape 1 : https://youtube.com/shorts/q8aKespAlyg
+  Etape 2 : https://youtu.be/oHZrEU40D3k
+  Etape 3 : https://youtu.be/bUIkfIEyZKI
+  Etape 4 : https://youtube.com/shorts/qKgQxyIqov4
+
+Il faut : une carte SD (FAT32), l'autoradio MIB2 Standard avec navigation (2 lecteurs SD),
+contact mis (moteur allume de preference).
+
+1. Preparer la carte
+   Decompresse ce paquet a la RACINE de la carte SD (metainfo2.txt doit etre a la racine).
+
+2. Installer la toolbox (mise a jour)
+   - Mets la carte dans le lecteur SD1 de l'autoradio.
+   - Maintiens le bouton MENU environ 10 secondes : l'ecran Testmode (mode service) s'ouvre.
+   - Software update (mise a jour du logiciel) -> carte SD -> "MIBStd2_Online_Approval",
+     puis lance la mise a jour.
+   - Attends la fin : l'autoradio redemarre tout seul.
+
+3. Installer RQL
+   - Ouvre le Green Menu : maintiens MENU environ 10 secondes -> Testmode
+     -> Green Engineering Menu.
+   - MIB STD2 Toolbox -> Customization -> GreenMenu
+     -> "Copy custom Green Engineering Menu screens and scripts to unit".
+   - Ferme puis rouvre le Green Menu : MIB STD2 Toolbox -> Customization -> RQL_menu.
+   - "1. Verifier la compatibilite" : compare les fichiers de ton autoradio a ceux pour
+     lesquels RQL est fait. Ne change rien. S'il dit PAS COMPATIBLE, n'installe pas.
+   - "2. Installer en essai", puis RQL_avance -> "Redemarrer l'autoradio".
+     Ce demarrage est un ESSAI : si quelque chose ne va pas, redemarre et tout revient
+     d'origine.
+   - Branche l'iPhone, lance Waze ou Plans : la carte s'affiche sur le cockpit avec le
+     compte-tours et les infos moteur.
+   - Tout marche ? Attends 1 minute, puis "3. Mettre en definitif".
+
+Les options se cochent dans RQL_menu : reste appuye sur une option pour la cocher ou la
+decocher. Apres un demarrage, attends 1 minute avant de
+redemarrer encore.
+
+Desinstaller : RQL_menu -> RQL_avance -> TOUT DESINSTALLER, puis redemarrer.
+Puis, pour enlever la toolbox : MIB STD2 Toolbox -> Update_and_Uninstall -> Uninstall Toolbox.
+
+Licence de la MIB STD2 Toolbox : dossier "licences".

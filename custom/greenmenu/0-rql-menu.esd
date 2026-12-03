@@ -1,0 +1,51 @@
+screen RQL_menu Customization
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_compatibilite.sh"
+    label   "1. Verifier la compatibilite (ne change rien)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_tout_installer.sh"
+    label   "2. Installer en essai (un seul demarrage), puis redemarrer"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_activer.sh"
+    label   "3. Tout marche ? Mettre en definitif"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_etat.sh"
+    label   "Etat et cases cochees"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   ""
+    poll    0
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Options - reste appuye pour cocher / decocher (au prochain demarrage) :"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_comptetours.sh"
+    label   "Compte-tours en haut du cockpit"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_infos.sh"
+    label   "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_couleur.sh"
+    label   "Couleur suivante (rouge, bleu, blanc, orange, violet, vert, cyan)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_carte.sh"
+    label   "Carte du telephone (sinon fleches d'origine)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_fluidite.sh"
+    label   "Fluidite maxi, 25 images/s (sinon 20)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zoom.sh"
+    label   "Zoom arriere x1,25"
