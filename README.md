@@ -2,13 +2,24 @@
 
 Contenu de la carte SD : MIB STD2 Toolbox + RQL.
 
+## Gratuit, pour toute la communaute
+
+Ce projet est et restera **gratuit** : je ne veux pas le vendre, car je souhaite que toute la
+communaute puisse en profiter.
+
+Si le projet t'a aide et que tu veux le soutenir, tu peux faire un **don** (libre, sans obligation) :
+
+**[Faire un don via PayPal](https://www.paypal.me/callmehayums)**
+
+Merci a tous ceux qui soutiennent le projet !
+
 ## Discord
 
 **https://discord.gg/gAr964KJsX**
 
 - Une question ? Le mieux est de passer par le Discord.
-- Je fais aussi des **scripts personnalises (payants)** pour le CarPlay ou tout autre script :
-  demande sur le Discord.
+- Je realise aussi des **scripts personnalises et uniques (payants)** pour les Polo :
+  CarPlay ou tout autre script. Demande sur le Discord.
 
 ## Videos de l'installation
 
