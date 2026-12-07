@@ -14,11 +14,16 @@ Videos de l'installation :
   Etape 3 : https://youtu.be/bUIkfIEyZKI
   Etape 4 : https://youtube.com/shorts/qKgQxyIqov4
 
-Il faut : une carte SD (FAT32), l'autoradio MIB2 Standard avec navigation (2 lecteurs SD),
+Il faut : une carte SD en FAT32 et VIDE (32 Go maximum), l'autoradio MIB2 Standard avec navigation (2 lecteurs SD),
 contact mis (moteur allume de preference).
 
 1. Preparer la carte
-   Decompresse ce paquet a la RACINE de la carte SD (metainfo2.txt doit etre a la racine).
+   La carte doit etre en FAT32 et VIDE : il ne doit rien rester d'une ancienne version.
+   Le plus simple est de la formater : clic droit sur la carte dans l'Explorateur
+   -> Formater -> Systeme de fichiers FAT32 -> Demarrer.
+   Attention, le formatage efface tout ce qu'il y a sur la carte. Au-dela de 32 Go,
+   Windows ne propose pas FAT32 : prends une carte de 32 Go ou moins.
+   Puis decompresse ce paquet a la RACINE de la carte (metainfo2.txt doit etre a la racine).
 
 2. Installer la toolbox (mise a jour)
    - Mets la carte dans le lecteur SD1 de l'autoradio.
@@ -45,6 +50,16 @@ contact mis (moteur allume de preference).
 Les options se cochent dans RQL_menu : reste appuye sur une option pour la cocher ou la
 decocher. Apres un demarrage, attends 1 minute avant de
 redemarrer encore.
+
+Mettre a jour RQL (toolbox deja installee, pas besoin de refaire le Software update) :
+  - Telecharge le nouveau RQL-carte-SD, formate la carte en FAT32 (elle doit etre VIDE),
+    puis decompresse le paquet a la RACINE.
+  - Carte dans SD1 : Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu
+    -> "Copy custom Green Engineering Menu screens and scripts to unit".
+  - Ferme et rouvre le Green Menu -> RQL_menu.
+  - Seulement si la nouvelle version change le CarPlay cockpit : "1. Verifier la
+    compatibilite", "2. Installer en essai" et redemarrer (tes options sont gardees),
+    puis "3. Mettre en definitif" si tout marche.
 
 Desinstaller : RQL_menu -> RQL_avance -> TOUT DESINSTALLER, puis redemarrer.
 Puis, pour enlever la toolbox : MIB STD2 Toolbox -> Update_and_Uninstall -> Uninstall Toolbox.
