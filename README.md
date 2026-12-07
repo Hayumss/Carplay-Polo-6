@@ -71,5 +71,6 @@ Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software upda
    2. Installer en essai, puis redemarrer (tes options sont gardees)
    3. Tout marche ? Mettre en definitif
 
-Pour la **1.4.2**, fais aussi l'etape 5 : le CarPlay cockpit change (image plus nette, P0480T acceptee).
+Pour la **1.4.3**, fais aussi l'etape 5 : le CarPlay cockpit change (image plus nette, P0480T acceptee).
+Installation refusee a cause de "dual navigation" ? Green Menu -> MIB STD2 Toolbox -> Customization -> Navigation -> **Disable dual navigation**, redemarre l'autoradio, puis refais **2. Installer en essai**.
 Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.

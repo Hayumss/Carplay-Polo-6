@@ -41,8 +41,24 @@ else
 fi
 rm -f $T
 
+echo "4. Autres patchs de la toolbox"
+navig=0
+if mcn_navignore_lines > /dev/null 2>&1; then
+  echo "   PAS OK :"
+  echo "   Le patch 'dual navigation' de la toolbox est active : RQL ne peut pas"
+  echo "   s'installer par-dessus. Desactive-le d'abord :"
+  echo "   GreenMenu -> Customization -> Navigation -> Disable dual navigation,"
+  echo "   puis redemarre l'autoradio (bouton marche appuye 10 s) et recommence."
+  navig=1
+else
+  echo "   OK"
+fi
+
 echo
-if [ $compat = 1 ]; then
+if [ $compat = 1 -a $navig = 1 ]; then
+  echo "PAS ENCORE : ton autoradio est compatible, mais desactive d'abord"
+  echo "'dual navigation' (voir le point 4), puis fais '2. Installer en essai'."
+elif [ $compat = 1 ]; then
   echo "COMPATIBLE : tu peux faire '2. Installer en essai'."
 else
   echo "PAS COMPATIBLE : n'installe pas. Ton autoradio n'a pas exactement la version"

@@ -13,6 +13,16 @@ if grep -q '>>> rql' $HMI 2>/dev/null; then
   echo
 fi
 
+. $SCR/mcn_common.sh
+if mcn_navignore_lines > /dev/null 2>&1; then
+  echo "INSTALLATION REFUSEE. Rien n'a ete modifie."
+  echo "Le patch 'dual navigation' de la toolbox est active : RQL ne peut pas"
+  echo "s'installer par-dessus. Desactive-le d'abord :"
+  echo "GreenMenu -> Customization -> Navigation -> Disable dual navigation,"
+  echo "puis redemarre l'autoradio (bouton marche appuye 10 s) et recommence."
+  exit 1
+fi
+
 echo "-- CarPlay cockpit : installation depuis la carte SD"
 $SCR/mcn_install.sh > /dev/shmem/rql-install.txt 2>&1
 r=$?
@@ -20,8 +30,8 @@ if [ $r -ne 0 ] || [ ! -e $DATA/trial ]; then
   tail -8 /dev/shmem/rql-install.txt
   rm -f /dev/shmem/rql-install.txt
   echo
-  echo "INSTALLATION REFUSEE (raison au-dessus). Rien n'a ete modifie."
-  echo "'1. Verifier la compatibilite' donne le detail en francais."
+  echo "INSTALLATION REFUSEE (raison au-dessus, en anglais). Rien n'a ete modifie."
+  echo "Pour l'explication : '1. Verifier la compatibilite'."
   exit 1
 fi
 rm -f /dev/shmem/rql-install.txt

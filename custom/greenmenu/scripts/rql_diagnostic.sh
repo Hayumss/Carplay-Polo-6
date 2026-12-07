@@ -41,6 +41,8 @@ else
   mcn_check_unit $SRC/preload.list >> $CT 2>&1 && echo "Type d'autoradio : OK" >> $CT || compat=non
   mcn_check_firmware $SRC/firmware.list >> $CT 2>&1 && echo "Fichiers du systeme : tous identiques" >> $CT ||
     compat=non
+  mcn_navignore_lines > /dev/null 2>&1 &&
+    { echo "Patch toolbox 'dual navigation' : ACTIVE, a desactiver avant d'installer RQL" >> $CT; navig=1; }
 fi
 
 {
@@ -121,7 +123,16 @@ if [ ! -s $out ]; then
   exit 1
 fi
 case $compat in
-  oui) echo "COMPATIBLE : ton autoradio a la bonne version, tu peux installer RQL." ;;
+  oui)
+    echo "COMPATIBLE : ton autoradio a la bonne version."
+    if [ "$navig" = 1 ]; then
+      echo "   Le patch 'dual navigation' de la toolbox est active : RQL ne peut pas"
+      echo "   s'installer par-dessus. Desactive-le d'abord :"
+      echo "   GreenMenu -> Customization -> Navigation -> Disable dual navigation,"
+      echo "   puis redemarre l'autoradio (bouton marche appuye 10 s) et recommence."
+    else
+      echo "Tu peux installer RQL."
+    fi ;;
   non)
     echo "PAS COMPATIBLE : ton autoradio n'a pas la version prevue, n'installe pas RQL."
     echo "C'est normal et sans risque : rien n'a ete installe ni modifie."
