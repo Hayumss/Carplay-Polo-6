@@ -6,7 +6,7 @@ script
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_diagnostic.sh"
-    label   "Enregistrer un diagnostic sur la carte SD (sans donnees personnelles)"
+    label   "Enregistrer un diagnostic + fichiers de l'autoradio sur la carte SD (sans donnees perso)"
 
 keyValue
     value   String sys 0x00000000 0

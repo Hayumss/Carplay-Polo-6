@@ -2,17 +2,87 @@
 . /tsd/etc/persistence/esd/scripts/rql_common.sh
 titre "Diagnostic"
 c=$(ou_carte) || { echo "Aucune carte SD trouvee. Mets la carte et recommence."; exit 1; }
-out=$c/rql-diagnostic-$(date +%Y%m%d-%H%M).txt
+[ -e $SCR/mcn_common.sh ] && . $SCR/mcn_common.sh
+d=$c/rql-diagnostic-$(date +%Y%m%d-%H%M)
+out=$d/diagnostic.txt
+F=$d/fichiers
+mkdir -p $F 2>/dev/null
+: > $out 2>/dev/null || { echo "Impossible d'ecrire sur la carte ($c). Est-elle protegee en ecriture ?"; exit 1; }
+echo "Patiente, ca prend jusqu'a une minute (environ 80 Mo sur la carte)..."
+
+SRC=
+v=$(mcn_card 2>/dev/null) && SRC=$v/custom/mst2-cluster-nav
+LISTE=/dev/shmem/rql-diag-liste
+{
+  [ -n "$SRC" -a -s "$SRC/firmware.list" ] && awk '!/^#/ && NF == 2 { print $1 }' < $SRC/firmware.list
+  for f in /tsd/bin/displaymanager/tsd.mibstd2.system.displaymanager /usr/lib/libOpenMAXAL.so.1 \
+      /tsd/lib/common/libtsd.common.so /tsd/lib/connectivitycommon/libtsd.connectivity.common.so \
+      /tsd/bin/sal/tsd.mibstd2.sal.main /tsd/lib/sal/carplay/libext.apple.carplay.airplay.so \
+      /tsd/lib/sal/carplay/libext.apple.carplay.support.so /tsd/lib/sal/gal/libext.google.gal.receiver.so \
+      /usr/lib/libmxcvpu.so.1 /usr/lib/libiap2client.so.1 /usr/sbin/mm-ipod /lib/dll/ipod-drvr-iap2.so \
+      /tsd/etc/system/cpu.conf /tsd/hmi/runHMI.sh /tsd/hmi/HMI/config/bundles.properties \
+      /tsd/hmi/ifs/MIBHMI.jxe /tsd/hmi/ifs/tsd.mibstd2.hmi.v2.jxe; do
+    echo $f
+  done
+} | awk '!vu[$0]++' > $LISTE
+
+CT=/dev/shmem/rql-diag-compat
+: > $CT
+if [ ! -e $SCR/mcn_common.sh ]; then
+  compat=inconnu
+  echo "(scripts RQL absents de l'autoradio : refais 'Copy custom ... to unit')" >> $CT
+elif [ -z "$SRC" ]; then
+  compat=inconnu
+  echo "(module RQL absent de la carte : pas de comparaison)" >> $CT
+else
+  compat=oui
+  mcn_check_version >> $CT 2>&1 && echo "Version HMI : OK" >> $CT ||
+    { echo "Version HMI : $(mcn_hmi_version) pas prevue (testees : $HMI_VERSIONS)" >> $CT; compat=non; }
+  mcn_check_unit $SRC/preload.list >> $CT 2>&1 && echo "Type d'autoradio : OK" >> $CT || compat=non
+  mcn_check_firmware $SRC/firmware.list >> $CT 2>&1 && echo "Fichiers du systeme : tous identiques" >> $CT ||
+    compat=non
+fi
+
 {
   echo "RQL - diagnostic du $(date)"
   echo
-  echo "== Etat"
-  echo "HMI : $(sed -n 's/^VERSION=//p' $HMI | head -1)"
-  echo "Module : $(head -1 $c/custom/mst2-cluster-nav/MANIFEST 2>/dev/null)"
+  echo "== Autoradio"
+  if [ -f /tsd/var/persistence/.persistence.vault ]; then
+    echo "Train : $(awk '/46924065 401 25/ { print $4 }' < /tsd/var/persistence/.persistence.vault | sed 's/[^[:print:]]//g' | head -1)"
+  else
+    echo "Train : (introuvable)"
+  fi
+  echo "HMI : $(sed -n 's/^VERSION=//p' < $HMI | head -1)"
+  echo "Systeme : $(uname -a 2>/dev/null)"
+  echo "Module sur la carte : $(head -1 < $SRC/MANIFEST 2>/dev/null || echo absent)"
+  echo
+  echo "== Compatibilite : $compat"
+  cat < $CT
+  echo
+  echo "== Fichiers de l'autoradio copies dans fichiers/"
+  while read f; do
+    n=$(echo "$f" | sed 's#^/##; s#/#_#g')
+    if [ ! -f "$f" ]; then
+      echo "absent  $f"
+    elif cp "$f" "$F/$n" 2>/dev/null; then
+      case "$f" in
+        *.jxe) echo "copie   $f" ;;
+        *) echo "copie   $f $(mcn_sum "$f" 2>/dev/null)" ;;
+      esac
+    else
+      echo "ECHEC   $f (carte pleine ?)"
+      rm -f "$F/$n"
+    fi
+  done < $LISTE
+  echo
+  echo "== Ou sont les bibliotheques CarPlay / Android Auto"
+  ls -l /tsd/bin/sal /tsd/lib/sal/carplay /tsd/lib/sal/gal /tsd/hmi/ifs 2>&1
+  echo
+  echo "== Etat RQL"
   etat
   echo
   echo "== Historique"
-  [ -s $DATA/history ] && tail -20 $DATA/history || echo "(vide)"
+  [ -s $DATA/history ] && tail -20 < $DATA/history || echo "(vide)"
   echo
   echo "== Compte-tours"
   echo "reglage : $(cat $DATA/revbar 2>/dev/null || echo absent)"
@@ -36,15 +106,35 @@ out=$c/rql-diagnostic-$(date +%Y%m%d-%H%M).txt
   ls -l /dev/shmem 2>/dev/null | grep -E 'mst2|rql'
   echo
   echo "== Demarrage des modules"
-  grep '^Bundle\.Startup\.Lateload' /tsd/hmi/HMI/config/bundles.properties
-  grep -n '^# >>> ' $HMI
+  grep '^Bundle\.Startup\.Lateload' < /tsd/hmi/HMI/config/bundles.properties
+  grep -n '^# >>> ' < $HMI
   echo
   echo "== Espace"
-  df -k /tsd/var 2>/dev/null
+  df -k /tsd/var $c 2>/dev/null
 } > $out 2>&1
-if [ -s $out ]; then
-  echo "Diagnostic enregistre : $out"
-  echo "Il ne contient pas de donnees personnelles."
-else
+rm -f $LISTE $CT
+sync
+
+if [ ! -s $out ]; then
   echo "Impossible d'ecrire sur la carte ($c). Est-elle protegee en ecriture ?"
+  exit 1
 fi
+case $compat in
+  oui) echo "COMPATIBLE : ton autoradio a la bonne version, tu peux installer RQL." ;;
+  non)
+    echo "PAS COMPATIBLE : ton autoradio n'a pas la version prevue, n'installe pas RQL."
+    echo "C'est normal et sans risque : rien n'a ete installe ni modifie."
+    echo "Les fichiers de ton autoradio sont enregistres sur la carte"
+    echo "pour qu'on puisse faire une version compatible avec la tienne." ;;
+  *) echo "Compatibilite non verifiee (voir le fichier). Les fichiers sont quand meme enregistres." ;;
+esac
+echo
+echo "Dossier : $d"
+echo "$(ls $F | wc -l | tr -d ' ') fichiers de l'autoradio copies."
+if grep -q '^ECHEC' < $out; then
+  echo "ATTENTION, certains fichiers n'ont pas pu etre copies (carte pleine ?) :"
+  grep '^ECHEC' < $out
+fi
+echo
+echo "Envoie TOUT le dossier ${d##*/} (zippe-le sur le PC)."
+echo "Pas de donnees personnelles dedans (ni numero de serie, ni telephone)."

@@ -47,5 +47,6 @@ if [ $compat = 1 ]; then
 else
   echo "PAS COMPATIBLE : n'installe pas. Ton autoradio n'a pas exactement la version"
   echo "pour laquelle RQL est fait ; l'installation serait de toute facon refusee."
-  echo "RQL_avance -> 'Enregistrer un diagnostic' et envoie-le pour une version adaptee."
+  echo "RQL_avance -> 'Enregistrer un diagnostic' : il copie aussi les fichiers de ton"
+  echo "autoradio sur la carte. Envoie tout le dossier rql-diagnostic-... pour une version adaptee."
 fi
