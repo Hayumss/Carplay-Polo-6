@@ -51,3 +51,20 @@ Pas sur de ta version ? Le bouton "1. Verifier la compatibilite" du menu RQL con
    3. Tout marche ? Mettre en definitif
 
 Detail dans `LISEZMOI.txt`.
+
+## Mettre a jour RQL
+
+Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software update :
+
+1. Telecharger le nouveau `RQL-carte-SD` dans **Releases**.
+2. Le decompresser a la RACINE de la carte SD, en **remplacant tous les fichiers**.
+3. Contact mis, carte dans le lecteur **SD1** : Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu
+   -> **Copy custom Green Engineering Menu screens and scripts to unit**.
+4. Fermer / rouvrir le Green Menu -> Customization -> RQL_menu.
+5. Seulement si la release dit que le **CarPlay cockpit** change :
+   1. Verifier la compatibilite
+   2. Installer en essai, puis redemarrer (tes options sont gardees)
+   3. Tout marche ? Mettre en definitif
+
+Pour la **1.4.1** (diagnostic seulement), les etapes 1 a 4 suffisent : ton CarPlay cockpit ne change pas.
+Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.

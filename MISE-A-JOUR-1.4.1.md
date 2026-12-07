@@ -7,6 +7,9 @@ La 1.4.1 ne change rien au CarPlay : elle ajoute seulement un diagnostic qui
 **enregistre les fichiers de ton autoradio sur la carte SD**. Avec ces fichiers, on peut
 preparer une version de RQL compatible avec ton autoradio.
 
+> Tu as deja RQL qui marche et tu veux juste passer en 1.4.1 ? Fais seulement les
+> etapes 1 et 2 ci-dessous : ton CarPlay cockpit ne change pas, pas besoin de reinstaller.
+
 **Rien n'est installe ni modifie dans la voiture.** Il n'y a pas de donnees personnelles
 dans le diagnostic (ni numero de serie, ni telephone).
 
