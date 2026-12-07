@@ -39,6 +39,10 @@ script
     label   "Couleur suivante (rouge, bleu, blanc, orange, violet, vert, cyan)"
 
 script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_image.sh"
+    label   "Image nette (decoche si le bas de la carte se coupe)"
+
+script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_carte.sh"
     label   "Carte du telephone (sinon fleches d'origine)"
 

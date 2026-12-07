@@ -165,14 +165,17 @@ mcn_check_firmware() {
     return 1
   fi
   bad=0
-  while read f sum; do
+  while read f sums; do
     case "$f" in ''|'#'*) continue ;; esac
     if [ ! -f "$f" ]; then
       echo "$f is not on this unit."
       bad=1
-    elif [ "$(mcn_sum "$f")" != "$sum" ]; then
-      echo "$f is another build."
-      bad=1
+    else
+      have=$(mcn_sum "$f")
+      case " $sums " in
+        *" $have "*) [ -n "$have" ] || { echo "$f could not be read."; bad=1; } ;;
+        *) echo "$f is another build."; bad=1 ;;
+      esac
     fi
   done < "$1"
   return $bad

@@ -31,7 +31,7 @@ Merci a tous ceux qui soutiennent le projet !
 ## Ce qu'il faut
 
 - Polo AW avec le **Virtual Cockpit**
-- Autoradio **MIB2 Standard avec navigation** (2 lecteurs SD), version **MST2_EU_VW_ZR_P0478T**
+- Autoradio **MIB2 Standard avec navigation** (2 lecteurs SD), version **MST2_EU_VW_ZR_P0478T** ou **MST2_EU_VW_ZR_P0480T**
 - Un **iPhone** (CarPlay)
 - **VCDS + cable + PC**, pour activer le Green Menu
 - Une **carte SD** (FAT32)
@@ -71,5 +71,5 @@ Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software upda
    2. Installer en essai, puis redemarrer (tes options sont gardees)
    3. Tout marche ? Mettre en definitif
 
-Pour la **1.4.1** (diagnostic seulement), les etapes 1 a 4 suffisent : ton CarPlay cockpit ne change pas.
+Pour la **1.4.2**, fais aussi l'etape 5 : le CarPlay cockpit change (image plus nette, P0480T acceptee).
 Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.

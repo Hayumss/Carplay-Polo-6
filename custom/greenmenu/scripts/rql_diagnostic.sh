@@ -14,7 +14,7 @@ SRC=
 v=$(mcn_card 2>/dev/null) && SRC=$v/custom/mst2-cluster-nav
 LISTE=/dev/shmem/rql-diag-liste
 {
-  [ -n "$SRC" -a -s "$SRC/firmware.list" ] && awk '!/^#/ && NF == 2 { print $1 }' < $SRC/firmware.list
+  [ -n "$SRC" -a -s "$SRC/firmware.list" ] && awk '!/^#/ && NF >= 2 { print $1 }' < $SRC/firmware.list
   for f in /tsd/bin/displaymanager/tsd.mibstd2.system.displaymanager /usr/lib/libOpenMAXAL.so.1 \
       /tsd/lib/common/libtsd.common.so /tsd/lib/connectivitycommon/libtsd.connectivity.common.so \
       /tsd/bin/sal/tsd.mibstd2.sal.main /tsd/lib/sal/carplay/libext.apple.carplay.airplay.so \
@@ -103,7 +103,7 @@ fi
   done
   echo
   echo "== Marques en memoire"
-  ls -l /dev/shmem 2>/dev/null | grep -E 'mst2|rql'
+  ls -l /dev/shmem 2>/dev/null | grep -E 'mst2|rql' | grep -v rql-diag
   echo
   echo "== Demarrage des modules"
   grep '^Bundle\.Startup\.Lateload' < /tsd/hmi/HMI/config/bundles.properties
@@ -113,6 +113,7 @@ fi
   df -k /tsd/var $c 2>/dev/null
 } > $out 2>&1
 rm -f $LISTE $CT
+grep -v ':SignalAction:' < $out > $d/diag.tmp && mv -f $d/diag.tmp $out
 sync
 
 if [ ! -s $out ]; then

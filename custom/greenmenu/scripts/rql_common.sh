@@ -19,6 +19,7 @@ coche() {
   case $1 in
     comptetours) [ -e $DATA/revbar -a ! -e $DATA/revbar-nobar ] ;;
     infos) [ -e $DATA/revbar -a ! -e $DATA/revbar-noinfo ] ;;
+    image) [ ! -e $DATA/image-legere ] ;;
     carte) [ "$(cat $DATA/mode 2>/dev/null)" != arrows ] ;;
     fluidite) [ "$(cat $DATA/fps 2>/dev/null)" != 20 ] ;;
     zoom) [ -s $DATA/zoom ] ;;
@@ -37,6 +38,7 @@ couleur() {
 liste_options() {
   ligne comptetours "Compte-tours en haut du cockpit"
   ligne infos "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
+  ligne image "Image nette (decoche si le bas de la carte se coupe)"
   ligne carte "Carte du telephone (sinon fleches d'origine)"
   ligne fluidite "Fluidite maxi, 25 images/s (sinon 20)"
   ligne zoom "Zoom arriere x1,25 (plus de carte, moins fluide)"
@@ -53,6 +55,7 @@ change() {
       if [ -e $DATA/revbar-nobar -a -e $DATA/revbar-noinfo ]; then rm -f $DATA/revbar
       else [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
+    image) coche image && touch $DATA/image-legere || rm -f $DATA/image-legere ;;
     carte) coche carte && echo arrows > $DATA/mode || echo auto > $DATA/mode ;;
     fluidite) coche fluidite && echo 20 > $DATA/fps || echo 25 > $DATA/fps ;;
     zoom) coche zoom && rm -f $DATA/zoom || echo 1250 > $DATA/zoom ;;
