@@ -31,11 +31,15 @@ dans le diagnostic (ni numero de serie, ni telephone).
 1. Telecharge **`RQL-carte-SD-1.4.1.zip`** dans **Releases** :
    https://github.com/Hayumss/Carplay-Polo-6/releases/tag/v1.4.1
 2. Mets la carte SD dans le PC.
-3. Decompresse le zip a la **RACINE** de la carte (`metainfo2.txt` doit etre directement
+3. **La carte doit etre en FAT32 et VIDE** : il ne doit rien rester de l'ancienne version.
+   Le plus simple est de la **formater** :
+   clic droit sur la carte dans l'Explorateur -> **Formater** -> Systeme de fichiers **FAT32**
+   -> **Demarrer**.
+   - Le formatage **efface tout** ce qu'il y a sur la carte.
+   - Si Windows ne propose pas FAT32 (carte de plus de 32 Go), prends une carte de 32 Go
+     ou moins.
+4. Decompresse le zip a la **RACINE** de la carte (`metainfo2.txt` doit etre directement
    sur la carte, pas dans un sous-dossier).
-   Si Windows demande de remplacer des fichiers : **Remplacer pour tous**.
-4. Si tu as un ancien fichier `rql-diagnostic-....txt` sur la carte, tu peux le supprimer
-   (il etait vide, c'etait l'ancienne version).
 5. Ejecte la carte proprement.
 
 ## Etape 2 : copier le nouveau menu dans l'autoradio

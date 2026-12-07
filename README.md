@@ -41,7 +41,8 @@ Pas sur de ta version ? Le bouton "1. Verifier la compatibilite" du menu RQL con
 ## Installation
 
 1. Telecharger `RQL-carte-SD` dans **Releases** (ou Code -> Download ZIP).
-2. Copier tout le contenu a la RACINE d'une carte SD en FAT32 (`metainfo2.txt` doit etre a la racine).
+2. Copier tout le contenu a la RACINE d'une carte SD en **FAT32 et VIDE** (formatee, voir plus bas)
+   (`metainfo2.txt` doit etre a la racine).
 3. Carte dans le lecteur SD1 : MENU 10 s -> Testmode -> Software update -> MIBStd2_Online_Approval.
    L'autoradio redemarre.
 4. Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu -> Copy custom...
@@ -57,7 +58,11 @@ Detail dans `LISEZMOI.txt`.
 Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software update :
 
 1. Telecharger le nouveau `RQL-carte-SD` dans **Releases**.
-2. Le decompresser a la RACINE de la carte SD, en **remplacant tous les fichiers**.
+2. **Vider la carte SD** : il ne doit rien rester de l'ancienne version. Le plus simple est de
+   la **formater en FAT32** (clic droit sur la carte -> Formater -> Systeme de fichiers FAT32
+   -> Demarrer). Attention, ca efface tout ce qu'il y a dessus. Au-dela de 32 Go, Windows ne
+   propose pas FAT32 : prends une carte de 32 Go ou moins.
+   Puis decompresser le zip a la RACINE de la carte vide (`metainfo2.txt` doit etre a la racine).
 3. Contact mis, carte dans le lecteur **SD1** : Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu
    -> **Copy custom Green Engineering Menu screens and scripts to unit**.
 4. Fermer / rouvrir le Green Menu -> Customization -> RQL_menu.
