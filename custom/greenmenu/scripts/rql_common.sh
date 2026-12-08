@@ -19,7 +19,13 @@ coche() {
   case $1 in
     comptetours) [ -e $DATA/revbar -a ! -e $DATA/revbar-nobar ] ;;
     infos) [ -e $DATA/revbar -a ! -e $DATA/revbar-noinfo ] ;;
+    musique) [ -e $DATA/revbar -a ! -e $DATA/revbar-nomusic ] ;;
+    zonerouge) [ ! -e $DATA/revbar-nowarm ] ;;
     image) [ ! -e $DATA/image-legere ] ;;
+    resume) [ -e $DATA/revbar -a ! -e $DATA/revbar-nostats ] ;;
+    records) [ ! -e $DATA/revbar-norecords ] ;;
+    boite) [ ! -e $DATA/revbar-noboite ] ;;
+    turbo) [ ! -e $DATA/revbar-noturbo ] ;;
     carte) [ "$(cat $DATA/mode 2>/dev/null)" != arrows ] ;;
     fluidite) [ "$(cat $DATA/fps 2>/dev/null)" != 20 ] ;;
     zoom) [ -s $DATA/zoom ] ;;
@@ -28,7 +34,8 @@ coche() {
 }
 
 ligne() { coche $1 && echo "[X] $2" || echo "[ ] $2"; }
-
+boite_seuil() { _b=$(cat $DATA/boite-seuil 2>/dev/null); case "$_b" in 90|95|100|105|110) echo $_b ;; *) echo 95 ;; esac; }
+boite_delai() { _b=$(cat $DATA/boite-delai 2>/dev/null); case "$_b" in 10|20|30|60) echo $_b ;; *) echo 20 ;; esac; }
 couleur() {
   set -A noms rouge bleu blanc orange violet vert cyan
   _cl=$(cat $DATA/revbar-color 2>/dev/null)
@@ -38,6 +45,13 @@ couleur() {
 liste_options() {
   ligne comptetours "Compte-tours en haut du cockpit"
   ligne infos "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
+  ligne musique "Musique a droite (pochette, titre, artiste)"
+  ligne zonerouge "Zone rouge plus basse tant que l'huile est froide"
+  ligne resume "Resume du trajet quand tu passes sur P"
+  ligne records "Mes records a cote du resume (vitesse, 0 a 100, eco)"
+  ligne boite "Alerte boite chaude a l'arret (DQ200)"
+  echo "    Boite chaude : des $(boite_seuil) C, apres $(boite_delai) s arrete en D"
+  ligne turbo "Turbo a refroidir avant de couper (compte a rebours sur P)"
   ligne image "Image nette (decoche si le bas de la carte se coupe)"
   ligne carte "Carte du telephone (sinon fleches d'origine)"
   ligne fluidite "Fluidite maxi, 25 images/s (sinon 20)"
@@ -48,13 +62,31 @@ liste_options() {
 change() {
   ok_installe || { pas_installe; return 1; }
   case $1 in
-    comptetours|infos)
-      [ -e $DATA/revbar ] || touch $DATA/revbar-nobar $DATA/revbar-noinfo
-      [ $1 = comptetours ] && _f=$DATA/revbar-nobar || _f=$DATA/revbar-noinfo
+    comptetours|infos|musique|resume)
+      [ -e $DATA/revbar ] ||
+        touch $DATA/revbar-nobar $DATA/revbar-noinfo $DATA/revbar-nomusic $DATA/revbar-nostats
+      case $1 in
+        comptetours) _f=$DATA/revbar-nobar ;;
+        infos) _f=$DATA/revbar-noinfo ;;
+        musique) _f=$DATA/revbar-nomusic ;;
+        *) _f=$DATA/revbar-nostats ;;
+      esac
       [ -e $_f ] && rm -f $_f || touch $_f
-      if [ -e $DATA/revbar-nobar -a -e $DATA/revbar-noinfo ]; then rm -f $DATA/revbar
+      if [ -e $DATA/revbar-nobar -a -e $DATA/revbar-noinfo -a -e $DATA/revbar-nomusic \
+           -a -e $DATA/revbar-nostats ]; then
+        rm -f $DATA/revbar
       else [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
+    zonerouge) coche zonerouge && touch $DATA/revbar-nowarm || rm -f $DATA/revbar-nowarm ;;
+    records) coche records && touch $DATA/revbar-norecords || rm -f $DATA/revbar-norecords ;;
+    boite) coche boite && touch $DATA/revbar-noboite || rm -f $DATA/revbar-noboite ;;
+    turbo) coche turbo && touch $DATA/revbar-noturbo || rm -f $DATA/revbar-noturbo ;;
+    boiteseuil)
+      case $(boite_seuil) in 90) _b=95 ;; 95) _b=100 ;; 100) _b=105 ;; 105) _b=110 ;; *) _b=90 ;; esac
+      echo $_b > $DATA/boite-seuil ;;
+    boitedelai)
+      case $(boite_delai) in 10) _b=20 ;; 20) _b=30 ;; 30) _b=60 ;; *) _b=10 ;; esac
+      echo $_b > $DATA/boite-delai ;;
     image) coche image && touch $DATA/image-legere || rm -f $DATA/image-legere ;;
     carte) coche carte && echo arrows > $DATA/mode || echo auto > $DATA/mode ;;
     fluidite) coche fluidite && echo 20 > $DATA/fps || echo 25 > $DATA/fps ;;

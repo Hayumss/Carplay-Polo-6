@@ -38,6 +38,23 @@ Merci a tous ceux qui soutiennent le projet !
 
 Pas sur de ta version ? Le bouton "1. Verifier la compatibilite" du menu RQL controle tout avant d'installer.
 
+## Ce que fait RQL
+
+La carte CarPlay (Waze, Plans, Google Maps) sur le Virtual Cockpit, et autour d'elle :
+
+- **Compte-tours** en haut du cockpit, avec zone rouge (plus basse tant que l'huile est froide)
+- **Infos moteur** a gauche : huile moteur, huile de boite, eau, couple, turbo, batterie
+- **Musique** a droite : pochette, titre et artiste du morceau en cours
+- **Resume du trajet** quand tu passes sur P : vitesse max, 0 a 100, virage et freinage max,
+  regime, turbo et couple max, conso, distance, duree, moyenne, carburant, badge ECO / NORMAL / SPORTIF
+- **Mes records** : vitesse max, 0 a 100 et meilleure conso, en or quand tu les bats
+- **Alerte boite chaude (DQ200)** quand tu restes arrete en D avec la boite chaude
+- **Turbo a refroidir** : compte a rebours sur P avant de couper le moteur
+- **Couleur** au choix, **image nette**, **fluidite** 25 images/s, **zoom arriere**,
+  ou les **fleches d'origine** a la place de la carte
+
+Tout se coche ou se decoche dans RQL_menu.
+
 ## Installation
 
 1. Telecharger `RQL-carte-SD` dans **Releases** (ou Code -> Download ZIP).
@@ -71,6 +88,6 @@ Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software upda
    2. Installer en essai, puis redemarrer (tes options sont gardees)
    3. Tout marche ? Mettre en definitif
 
-Pour la **1.4.3**, fais aussi l'etape 5 : le CarPlay cockpit change (image plus nette, P0480T acceptee).
+Pour la **1.5**, fais aussi l'etape 5 : le CarPlay cockpit change (musique, resume du trajet, records, alertes).
 Installation refusee a cause de "dual navigation" ? Green Menu -> MIB STD2 Toolbox -> Customization -> Navigation -> **Disable dual navigation**, redemarre l'autoradio, puis refais **2. Installer en essai**.
 Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.

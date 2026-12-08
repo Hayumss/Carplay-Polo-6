@@ -1,9 +1,9 @@
-# RQL 1.4.3
+# RQL 1.5
 bundles.block bb333da47a000000
-firmware.list e6f1bf16b1030000
-libmcn_dm.so 18e680e190420000
-libmcn_ipod.so 2895ebc7f85a0000
-libmcn_sal.so 3f66de9dd4ad0100
-mst2-cluster-nav.jar e76528dad9c40000
+firmware.list 82ac78e698020000
+libmcn_dm.so a20fe3bfa8420000
+libmcn_ipod.so 34e3e07b105b0000
+libmcn_sal.so 445efd7c38cf0200
+mst2-cluster-nav.jar 6778ae6ce8fb0000
 preload.list dde77bee4d000000
 runHMI.block 4c8f148152150000

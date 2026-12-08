@@ -104,6 +104,14 @@ fi
     grep -E 'transcode|cluster stream|zoom|started|settled|start failed' < $l | tail -50
   done
   echo
+  echo "== Pochette et alertes"
+  echo "alerte (n type valeur seuil) : $(cat /dev/shmem/mst2-cluster-nav-alert 2>/dev/null || echo absent)"
+  for l in $DATA/log.1 $DATA/log /dev/shmem/mst2-cluster-nav.log; do
+    [ -f $l ] || continue
+    echo "-- $l"
+    grep -E -i 'cover|now playing|cluster media|alert' < $l | tail -40
+  done
+  echo
   echo "== Marques en memoire"
   ls -l /dev/shmem 2>/dev/null | grep -E 'mst2|rql' | grep -v rql-diag
   echo

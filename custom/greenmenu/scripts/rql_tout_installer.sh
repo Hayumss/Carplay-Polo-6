@@ -38,7 +38,7 @@ rm -f /dev/shmem/rql-install.txt
 
 if [ ! -e $DATA/options ]; then
   echo 7000 > $DATA/revbar
-  rm -f $DATA/revbar-noinfo $DATA/revbar-nobar
+  rm -f $DATA/revbar-noinfo $DATA/revbar-nobar $DATA/revbar-nomusic $DATA/revbar-nowarm $DATA/revbar-nostats $DATA/image-legere $DATA/revbar-noboite $DATA/revbar-noturbo $DATA/revbar-nolimite $DATA/boite-seuil $DATA/boite-delai
   touch $DATA/options
 fi
 sync

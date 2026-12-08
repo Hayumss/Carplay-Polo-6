@@ -22,6 +22,7 @@ if [ ! -e /dev/shmem/mst2-cluster-nav-hmi-ok ]; then
   exit 1
 fi
 $SET enable > /dev/null 2>&1
+sync
 if [ -e $DATA/enabled ]; then
   echo "EN DEFINITIF : le CarPlay cockpit se lancera a chaque demarrage."
 else

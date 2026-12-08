@@ -35,8 +35,40 @@ script
     label   "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
 
 script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_musique.sh"
+    label   "Musique a droite (pochette, titre, artiste)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zonerouge.sh"
+    label   "Zone rouge plus basse tant que l'huile est froide"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_resume.sh"
+    label   "Resume du trajet quand tu passes sur P"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_records.sh"
+    label   "Mes records a cote du resume (vitesse, 0 a 100, eco)"
+
+script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_couleur.sh"
     label   "Couleur suivante (rouge, bleu, blanc, orange, violet, vert, cyan)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boite.sh"
+    label   "Alerte boite chaude a l'arret (DQ200) : repasse en N"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boiteseuil.sh"
+    label   "Boite chaude : seuil suivant (90, 95, 100, 105, 110 C)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boitedelai.sh"
+    label   "Boite chaude : delai suivant (10, 20, 30, 60 s a l'arret)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_turbo.sh"
+    label   "Turbo a refroidir avant de couper (compte a rebours sur P)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_image.sh"
