@@ -19,8 +19,8 @@ keyValue
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_desactiver.sh"
-    label   "Desactiver le CarPlay cockpit"
+    label   "Desactiver le cockpit RQL"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_tout_desinstaller.sh"
-    label   "TOUT DESINSTALLER (CarPlay cockpit et menu RQL, retour d'origine)"
+    label   "TOUT DESINSTALLER (cockpit RQL et menu RQL, retour d'origine)"

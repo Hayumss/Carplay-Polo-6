@@ -4,7 +4,7 @@ titre "Tout desinstaller"
 ok=1
 
 if [ -e $DATA/mst2-cluster-nav.jar ] || grep -q 'mst2-cluster-nav' $HMI 2>/dev/null; then
-  echo "-- CarPlay cockpit : remise des fichiers d'origine"
+  echo "-- Cockpit RQL : remise des fichiers d'origine"
   if [ -x $SCR/mcn_uninstall.sh ]; then
     $SCR/mcn_uninstall.sh > /dev/shmem/rql-uninstall.txt 2>&1 || ok=0
     tail -3 /dev/shmem/rql-uninstall.txt
@@ -34,7 +34,7 @@ echo
 echo "TOUT EST DESINSTALLE. L'autoradio est comme a l'origine."
 echo "Ferme le Green Menu et redemarre l'autoradio."
 echo "Pour reinstaller : carte SD, GreenMenu -> 'Copy custom...', puis"
-echo "RQL_menu -> TOUT INSTALLER."
+echo "RQL_menu -> '2. Installer'."
 sync
 . $SCR/util_mount.sh
 rm -f $GEM/0-rql-menu.esd $GEM/0-rql-menu-avance.esd $GEM/rql.esd \

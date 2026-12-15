@@ -1,10 +1,11 @@
-# RQL 1.6.2 (test)
-accueil.h264 6becece93ad50900
+# RQL 1.7 (test)
+accueil.h264 07bcf47c1b3f0700
 bundles.block bb333da47a000000
 firmware.list 34fd9f9dab030000
 libmcn_dm.so f2af9a4494430000
 libmcn_ipod.so eac52c16985d0000
-libmcn_sal.so 3636b3be40750300
-mst2-cluster-nav.jar 2a45d939e62b0100
+libmcn_sal.so 8ed48d2c14910300
+mst2-cluster-nav.jar 0a4e988b2b330100
 preload.list dde77bee4d000000
 runHMI.block 4c8f148152150000
+menu.sums 3261c78a74070000

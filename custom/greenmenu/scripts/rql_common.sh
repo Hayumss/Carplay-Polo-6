@@ -15,6 +15,27 @@ ok_installe() { [ -e $DATA/mst2-cluster-nav.jar ] && [ -x $SET ]; }
 
 pas_installe() { echo "Rien d'installe. Fais d'abord '2. Installer en essai'."; }
 
+telephones() {
+  if [ -e $DATA/sans-androidauto ]; then echo carplay
+  elif [ -e $DATA/sans-carplay ]; then echo android
+  else echo deux
+  fi
+}
+telephones_nom() {
+  case $(telephones) in
+    carplay) echo "CarPlay seulement (iPhone)" ;;
+    android) echo "Android Auto seulement" ;;
+    *) echo "les deux (CarPlay et Android Auto)" ;;
+  esac
+}
+choisir_telephones() {
+  rm -f $DATA/sans-carplay $DATA/sans-androidauto
+  case $1 in
+    carplay) touch $DATA/sans-androidauto ;;
+    android) touch $DATA/sans-carplay ;;
+  esac
+}
+
 coche() {
   case $1 in
     comptetours) [ -e $DATA/revbar -a ! -e $DATA/revbar-nobar ] ;;
@@ -47,6 +68,7 @@ couleur() {
 }
 
 liste_options() {
+  echo "    Telephones : $(telephones_nom)"
   ligne comptetours "Compte-tours en haut du cockpit"
   ligne infos "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
   ligne musique "Musique a droite (pochette, titre, artiste)"
@@ -93,6 +115,9 @@ change() {
       if coche $1; then touch $DATA/revbar-no$1
       else rm -f $DATA/revbar-no$1; [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
+    telephones)
+      case $(telephones) in carplay) choisir_telephones android ;; android) choisir_telephones deux ;;
+        *) choisir_telephones carplay ;; esac ;;
     zonerouge) coche zonerouge && touch $DATA/revbar-nowarm || rm -f $DATA/revbar-nowarm ;;
     records) coche records && touch $DATA/revbar-norecords || rm -f $DATA/revbar-norecords ;;
     boite) coche boite && touch $DATA/revbar-noboite || rm -f $DATA/revbar-noboite ;;
@@ -115,6 +140,9 @@ change() {
   esac
   sync
   case $1 in
+    telephones)
+      echo "Cockpit RQL pour : $(telephones_nom)"
+      echo "Enregistre. Redemarre l'autoradio pour que ce soit pris en compte." ;;
     carte|fluidite|zoom|image|accueil)
       echo "Enregistre. S'applique au prochain branchement du telephone"
       echo "(debranche / rebranche), pas besoin de redemarrer l'autoradio." ;;

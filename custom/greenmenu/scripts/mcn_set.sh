@@ -62,7 +62,7 @@ case "$1" in
         echo "### $c"
         $c 2>&1
       done
-      for f in mode fps keyframe scene display kbps zoom enabled \
+      for f in sans-carplay sans-androidauto mode fps keyframe scene display kbps zoom enabled \
         trial off-reason history history.old hmi-busy hmi-strikes boot-up boot-loops \
         off-sal off-dm off-ipod \
         strikes-sal strikes-dm strikes-ipod busy-sal busy-dm busy-ipod; do

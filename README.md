@@ -1,10 +1,19 @@
-# RQL - CarPlay sur le Virtual Cockpit (VW Polo AW)
+# RQL - CarPlay et Android Auto sur le Virtual Cockpit (VW Polo AW)
 
-Contenu de la carte SD : MIB STD2 Toolbox + RQL.
+Contenu de la carte SD : MIB STD2 Toolbox + RQL. **Un seul paquet pour CarPlay et Android Auto** :
+au moment d'installer, dans la voiture, tu choisis **CarPlay seulement**, **Android Auto seulement**
+ou **les deux** (deux conducteurs, deux telephones). Ca se change ensuite dans le menu, sans reinstaller.
 
-> **RQL 1.6.2 = version de test.** Elle passe tous les tests sur PC mais n'a pas encore roule dans
+Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
+[Android-Auto-Polo-6](https://github.com/Hayumss/Android-Auto-Polo-6) contiennent exactement la meme
+chose : prends n'importe lequel.
+
+> **RQL 1.7 = version de test.** Elle passe tous les tests sur PC mais n'a pas encore roule dans
 > une voiture. Pour la version eprouvee, prends la **1.5** dans Releases. L'installation se fait en
 > essai : si quelque chose ne va pas, redemarre l'autoradio et tout revient d'origine.
+
+> **Android Auto : jamais essaye en vrai**, je n'ai pas de telephone Android. Si tu l'essaies,
+> dis-moi sur le Discord si ca marche.
 
 ## Gratuit, pour toute la communaute
 
@@ -23,7 +32,7 @@ Merci a tous ceux qui soutiennent le projet !
 
 - Une question ? Le mieux est de passer par le Discord.
 - Je realise aussi des **scripts personnalises et uniques (payants)** pour les Polo :
-  CarPlay ou tout autre script. Demande sur le Discord.
+  CarPlay, Android Auto ou tout autre script. Demande sur le Discord.
 
 ## Videos de l'installation
 
@@ -36,7 +45,7 @@ Merci a tous ceux qui soutiennent le projet !
 
 - Polo AW avec le **Virtual Cockpit**
 - Autoradio **MIB2 Standard avec navigation** (2 lecteurs SD), version **MST2_EU_VW_ZR_P0478T** ou **MST2_EU_VW_ZR_P0480T**
-- Un **iPhone** (CarPlay)
+- Un **iPhone** (CarPlay) ou un **telephone Android** avec **Android Auto**, ou les deux
 - **VCDS + cable + PC**, pour activer le Green Menu
 - Une **carte SD** (FAT32)
 
@@ -44,18 +53,22 @@ Pas sur de ta version ? Le bouton "1. Verifier la compatibilite" du menu RQL con
 
 ## Ce que fait RQL
 
-La carte CarPlay (Waze, Plans, Google Maps) sur le Virtual Cockpit, et autour d'elle :
+La carte du telephone (Waze, Plans, Google Maps) sur le Virtual Cockpit, et autour d'elle :
 
 - **Compte-tours** en haut du cockpit, avec zone rouge (plus basse tant que l'huile est froide)
 - **Infos moteur** a gauche : huile moteur, huile de boite, eau, couple, turbo, batterie
 - **Musique** a droite : pochette, titre et artiste du morceau en cours
-- **Accueil anime** quand CarPlay demarre, pendant que la carte se charge (nouveau, 1.6)
-- **Trajet** en bas pendant un guidage CarPlay : km restants, heure d'arrivee, temps restant (nouveau, 1.6.2)
+- **Accueil anime** quand CarPlay demarre, pendant que la carte se charge (CarPlay)
+- **Trajet** en bas pendant un guidage CarPlay : km restants, heure d'arrivee, temps restant
 - **Fleches de direction** a droite, qui glissent par-dessus la musique avant un virage : fleche,
-  distance, rue (CarPlay, nouveau, 1.6.2)
-- **Mode sport** : puissance, chronos 0-100 et 100-200, G, temperatures (nouveau, 1.6)
-- **Courbe de puissance** affichee a la fin d'un run, en mode sport (nouveau, 1.6)
-- **Profils en un clic** : Quotidien, Run ou Minimal (nouveau, 1.6)
+  distance, rue (CarPlay)
+- **Mode sport** : puissance, chronos 0-100 et 100-200, G, temperatures, et un voyant
+  A FROID / PRETE / CHAUD (nouveau, 1.7)
+- **Courbe de puissance** a la fin d'un run, en mode sport : elle reste jusqu'a ce que tu la fermes,
+  avec une touche du volant ou pied a fond (nouveau, 1.7)
+- **Bilan sport** quand tu passes sur P en mode sport : chronos, derniere courbe, maxi du trajet,
+  temperatures (nouveau, 1.7)
+- **Profils en un clic** : Quotidien, Run ou Minimal
 - **Resume du trajet** quand tu passes sur P : vitesse max, 0 a 100, virage et freinage max,
   regime, turbo et couple max, conso, distance, duree, moyenne, carburant, badge ECO / NORMAL / SPORTIF
 - **Mes records** : vitesse max, 0 a 100 et meilleure conso, en or quand tu les bats
@@ -76,8 +89,13 @@ Tout se coche ou se decoche dans RQL_menu.
 4. Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu -> Copy custom...
 5. Fermer / rouvrir le Green Menu -> Customization -> RQL_menu :
    1. Verifier la compatibilite
-   2. Installer en essai, puis redemarrer
-   3. Tout marche ? Mettre en definitif
+   2. Installer en essai : **CarPlay seulement**, **Android Auto seulement** ou **les deux**,
+      puis redemarrer
+   3. Branche le telephone et lance ta navigation. Tout marche ? Attends 1 minute, puis
+      "3. Mettre en definitif"
+
+Le telephone que tu n'as pas choisi marche comme avant, avec le cockpit d'origine.
+Les videos montrent une version plus ancienne : le choix du telephone n'y est pas encore.
 
 Detail dans `LISEZMOI.txt`.
 
@@ -91,14 +109,22 @@ Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software upda
    -> Demarrer). Attention, ca efface tout ce qu'il y a dessus. Au-dela de 32 Go, Windows ne
    propose pas FAT32 : prends une carte de 32 Go ou moins.
    Puis decompresser le zip a la RACINE de la carte vide (`metainfo2.txt` doit etre a la racine).
-3. Contact mis, carte dans le lecteur **SD1** : Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu
-   -> **Copy custom Green Engineering Menu screens and scripts to unit**.
-4. Fermer / rouvrir le Green Menu -> Customization -> RQL_menu.
-5. Seulement si la release dit que le **CarPlay cockpit** change :
-   1. Verifier la compatibilite
-   2. Installer en essai, puis redemarrer (tes options sont gardees)
-   3. Tout marche ? Mettre en definitif
+3. Contact mis, carte dans le lecteur **SD1** : Green Menu -> RQL_menu ->
+   **MISE A JOUR depuis la carte SD**. Tes options, tes records et ton choix de telephone sont gardes.
+4. **Redemarrer l'autoradio** (juste en dessous), branche le telephone, verifie que tout marche.
+5. Attends 1 minute, puis **3. Mettre en definitif**.
 
-Pour la **1.6.2**, fais aussi l'etape 5 : le CarPlay cockpit change (trajet, fleches, et tout ce que la 1.6 apportait).
+Pas de bouton "MISE A JOUR" dans ton menu (version 1.6.2 ou plus ancienne) ? Une derniere fois :
+Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu -> **Copy custom Green Engineering Menu
+screens and scripts to unit**, ferme et rouvre le Green Menu, puis reprends a l'etape 3.
+
+Changer de telephone plus tard : RQL_menu -> **Telephones : choix suivant**, puis redemarre.
+
 Installation refusee a cause de "dual navigation" ? Green Menu -> MIB STD2 Toolbox -> Customization -> Navigation -> **Disable dual navigation**, redemarre l'autoradio, puis refais **2. Installer en essai**.
 Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.
+
+## Licence et credits
+
+Le cockpit RQL est une version modifiee de [mst2-cluster-nav](https://github.com/perkthefox/mst2-cluster-nav)
+d'Anton Perk, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) :
+meme licence ici, pas de vente. Licence de la MIB STD2 Toolbox : dossier `licences`.

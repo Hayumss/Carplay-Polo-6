@@ -23,7 +23,7 @@ if mcn_navignore_lines > /dev/null 2>&1; then
   exit 1
 fi
 
-echo "-- CarPlay cockpit : installation depuis la carte SD"
+echo "-- Cockpit RQL : installation depuis la carte SD"
 $SCR/mcn_install.sh > /dev/shmem/rql-install.txt 2>&1
 r=$?
 if [ $r -ne 0 ] || [ ! -e $DATA/trial ]; then
@@ -41,6 +41,7 @@ if [ ! -e $DATA/options ]; then
   rm -f $DATA/revbar-noinfo $DATA/revbar-nobar $DATA/revbar-nomusic $DATA/revbar-nowarm $DATA/revbar-nostats $DATA/image-legere $DATA/revbar-noboite $DATA/revbar-noturbo $DATA/revbar-nolimite $DATA/revbar-sport $DATA/boite-seuil $DATA/boite-delai
   touch $DATA/options
 fi
+[ -z "$1" ] || choisir_telephones "$1"
 sync
 
 . $SCR/util_mount.sh
@@ -57,12 +58,12 @@ sync
 . $SCR/util_mount_ro.sh
 
 echo
-echo "INSTALLE EN ESSAI."
+echo "INSTALLE EN ESSAI pour : $(telephones_nom)"
 echo
 liste_options
 echo
 echo "Maintenant :"
-echo " - redemarre l'autoradio (RQL_avance -> Redemarrer) : c'est le demarrage d'essai ;"
-echo " - branche l'iPhone, lance Waze ou Plans : la carte doit s'afficher sur le cockpit ;"
+echo " - redemarre l'autoradio ('Redemarrer l'autoradio', en haut du menu) : c'est le demarrage d'essai ;"
+echo " - branche le telephone, lance ta navigation : la carte doit s'afficher sur le cockpit ;"
 echo " - si tout marche, attends 1 minute puis '3. Mettre en definitif'."
 echo "Si quelque chose ne va pas, redemarre simplement : tout revient d'origine."
