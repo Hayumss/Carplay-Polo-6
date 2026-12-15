@@ -2,7 +2,7 @@
 
 Contenu de la carte SD : MIB STD2 Toolbox + RQL.
 
-> **RQL 1.6 = version de test.** Elle passe tous les tests sur PC mais n'a pas encore roule dans
+> **RQL 1.6.2 = version de test.** Elle passe tous les tests sur PC mais n'a pas encore roule dans
 > une voiture. Pour la version eprouvee, prends la **1.5** dans Releases. L'installation se fait en
 > essai : si quelque chose ne va pas, redemarre l'autoradio et tout revient d'origine.
 
@@ -50,6 +50,9 @@ La carte CarPlay (Waze, Plans, Google Maps) sur le Virtual Cockpit, et autour d'
 - **Infos moteur** a gauche : huile moteur, huile de boite, eau, couple, turbo, batterie
 - **Musique** a droite : pochette, titre et artiste du morceau en cours
 - **Accueil anime** quand CarPlay demarre, pendant que la carte se charge (nouveau, 1.6)
+- **Trajet** en bas pendant un guidage CarPlay : km restants, heure d'arrivee, temps restant (nouveau, 1.6.2)
+- **Fleches de direction** a droite, qui glissent par-dessus la musique avant un virage : fleche,
+  distance, rue (CarPlay, nouveau, 1.6.2)
 - **Mode sport** : puissance, chronos 0-100 et 100-200, G, temperatures (nouveau, 1.6)
 - **Courbe de puissance** affichee a la fin d'un run, en mode sport (nouveau, 1.6)
 - **Profils en un clic** : Quotidien, Run ou Minimal (nouveau, 1.6)
@@ -96,6 +99,6 @@ Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software upda
    2. Installer en essai, puis redemarrer (tes options sont gardees)
    3. Tout marche ? Mettre en definitif
 
-Pour la **1.6**, fais aussi l'etape 5 : le CarPlay cockpit change (mode sport, courbe de puissance, accueil).
+Pour la **1.6.2**, fais aussi l'etape 5 : le CarPlay cockpit change (trajet, fleches, et tout ce que la 1.6 apportait).
 Installation refusee a cause de "dual navigation" ? Green Menu -> MIB STD2 Toolbox -> Customization -> Navigation -> **Disable dual navigation**, redemarre l'autoradio, puis refais **2. Installer en essai**.
 Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.

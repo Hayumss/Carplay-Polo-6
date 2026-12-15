@@ -47,6 +47,13 @@ contact mis (moteur allume de preference).
      compte-tours et les infos moteur.
    - Tout marche ? Attends 1 minute, puis "3. Mettre en definitif".
 
+Nouveau dans la 1.6.2 (version de test, pas encore essayee en voiture) :
+  - Trajet en bas du cockpit pendant un guidage CarPlay : km restants, heure d'arrivee,
+    temps restant.
+  - Fleches de direction a droite, qui glissent par-dessus la musique avant un virage
+    (vers 300 m en ville, 1 km sur voie rapide) : fleche, distance, rue.
+  - Les deux se decochent dans RQL_menu si tu n'en veux pas.
+
 Nouveau dans la 1.6 (version de test, pas encore essayee en voiture) :
   - Mode sport : puissance, chronos 0-100 et 100-200, G, temperatures.
   - Courbe de puissance a la fin d'un run, en mode sport.
