@@ -58,8 +58,12 @@ Pas besoin de reinstaller.
 
 Android Auto n'a encore jamais ete essaye en vrai : dis-nous sur le Discord si ca marche.
 
-A savoir : le trajet en bas et les fleches a droite marchent avec Plans et Google Maps.
-Waze n'envoie pas ces infos a la voiture : sa carte s'affiche, mais sans le trajet ni les fleches.
+A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
+a la voiture : sa carte s'affiche, mais sans les fleches.
+
+Nouveau dans la 1.7.2 :
+  - Plus de bandeau trajet en bas (km, arrivee, temps) : il faisait doublon avec Plans et
+    Google Maps, qui l'affichent deja.
 
 Nouveau dans la 1.7 :
   - Un seul paquet pour CarPlay et Android Auto, avec le choix a l'installation.
@@ -73,11 +77,9 @@ Nouveau dans la 1.6.3 :
   - Bouton "MISE A JOUR depuis la carte SD" en haut de RQL_menu : plus besoin de "Copy custom".
 
 Nouveau dans la 1.6.2 :
-  - Trajet en bas du cockpit pendant un guidage CarPlay : km restants, heure d'arrivee,
-    temps restant.
   - Fleches de direction a droite, qui glissent par-dessus la musique avant un virage
     (vers 300 m en ville, 1 km sur voie rapide) : fleche, distance, rue.
-  - Les deux se decochent dans RQL_menu si tu n'en veux pas.
+  - Elles se decochent dans RQL_menu si tu n'en veux pas.
 
 Nouveau dans la 1.6 :
   - Mode sport : puissance, chronos 0-100 et 100-200, G, temperatures.

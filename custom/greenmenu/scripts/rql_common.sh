@@ -42,7 +42,6 @@ coche() {
     infos) [ -e $DATA/revbar -a ! -e $DATA/revbar-noinfo ] ;;
     musique) [ -e $DATA/revbar -a ! -e $DATA/revbar-nomusic ] ;;
     sport) [ -e $DATA/revbar -a -e $DATA/revbar-sport ] ;;
-    trajet) [ -e $DATA/revbar -a ! -e $DATA/revbar-notrajet ] ;;
     fleches) [ -e $DATA/revbar -a ! -e $DATA/revbar-nofleches ] ;;
     zonerouge) [ ! -e $DATA/revbar-nowarm ] ;;
     image) [ ! -e $DATA/image-legere ] ;;
@@ -72,8 +71,7 @@ liste_options() {
   ligne comptetours "Compte-tours en haut du cockpit"
   ligne infos "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
   ligne musique "Musique a droite (pochette, titre, artiste)"
-  ligne trajet "Trajet en bas (km, arrivee, temps restant, avec CarPlay)"
-  ligne fleches "Fleches de direction a droite, par-dessus la musique (CarPlay)"
+  ligne fleches "Fleches de direction a droite (Plans et Google Maps, pas Waze)"
   ligne sport "Mode sport (puissance, chronos 0-100 / 100-200, G, temperatures)"
   ligne zonerouge "Zone rouge plus basse tant que l'huile est froide"
   ligne resume "Resume du trajet quand tu passes sur P"
@@ -111,7 +109,7 @@ change() {
       if coche sport; then rm -f $DATA/revbar-sport
       else touch $DATA/revbar-sport; [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
-    trajet|fleches)
+    fleches)
       if coche $1; then touch $DATA/revbar-no$1
       else rm -f $DATA/revbar-no$1; [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
@@ -172,7 +170,7 @@ profil() {
       _t="Run : compte-tours, mode sport (puissance, chronos, courbe), resume, records, alertes" ;;
     minimal)
       touch $DATA/revbar-nobar $DATA/revbar-noinfo $DATA/revbar-nomusic $DATA/revbar-nostats \
-            $DATA/revbar-norecords $DATA/revbar-notrajet $DATA/revbar-nofleches
+            $DATA/revbar-norecords $DATA/revbar-nofleches
       _t="Minimal : juste la carte (les alertes boite et turbo restent, par securite)" ;;
   esac
   echo $1 > $DATA/profil

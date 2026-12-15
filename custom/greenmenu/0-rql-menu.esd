@@ -96,12 +96,8 @@ script
     label   "Musique a droite (pochette, titre, artiste)"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_trajet.sh"
-    label   "Trajet en bas (km, arrivee, temps restant, avec CarPlay)"
-
-script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_fleches.sh"
-    label   "Fleches de direction a droite, par-dessus la musique (CarPlay)"
+    label   "Fleches de direction a droite (Plans et Google Maps, pas Waze)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_sport.sh"

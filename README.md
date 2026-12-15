@@ -8,7 +8,7 @@ Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
 [Android-Auto-Polo-6](https://github.com/Hayumss/Android-Auto-Polo-6) contiennent exactement la meme
 chose : prends n'importe lequel.
 
-> **RQL 1.7** : essayee en voiture avec CarPlay. L'installation se fait toujours en essai : si quelque
+> **RQL 1.7.2** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet. L'installation se fait toujours en essai : si quelque
 > chose ne va pas, redemarre l'autoradio et tout revient d'origine.
 
 > **Android Auto : jamais essaye en vrai**, je n'ai pas de telephone Android. Si tu l'essaies,
@@ -58,10 +58,8 @@ La carte du telephone (Waze, Plans, Google Maps) sur le Virtual Cockpit, et auto
 - **Infos moteur** a gauche : huile moteur, huile de boite, eau, couple, turbo, batterie
 - **Musique** a droite : pochette, titre et artiste du morceau en cours
 - **Accueil anime** quand CarPlay demarre, pendant que la carte se charge (CarPlay)
-- **Trajet** en bas pendant un guidage CarPlay : km restants, heure d'arrivee, temps restant
-  (Plans et Google Maps ; Waze n'envoie pas ces infos a la voiture)
 - **Fleches de direction** a droite, qui glissent par-dessus la musique avant un virage : fleche,
-  distance, rue (CarPlay, avec Plans et Google Maps, pas Waze)
+  distance, rue (CarPlay, avec Plans et Google Maps ; Waze n'envoie pas ces infos a la voiture)
 - **Mode sport** : puissance, chronos 0-100 et 100-200, G, temperatures, et un voyant
   A FROID / PRETE / CHAUD (nouveau, 1.7)
 - **Courbe de puissance** a la fin d'un run, en mode sport : elle reste jusqu'a ce que tu la fermes,

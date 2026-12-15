@@ -1,11 +1,11 @@
 0-rql-menu-avance.esd 1de921f744030000
-0-rql-menu.esd c86acabffe140000
+0-rql-menu.esd a5b2906261140000
 scripts/mcn_common.sh a9fa9128ae1c0000
 scripts/mcn_install.sh 3bf70589bd110000
 scripts/mcn_set.sh 0f0f7ebe0f160000
 scripts/mcn_uninstall.sh 549c3e875f010000
 scripts/rql_activer.sh 44d7889133040000
-scripts/rql_common.sh 1170bd4a37240000
+scripts/rql_common.sh 64db2cb38f230000
 scripts/rql_compatibilite.sh f624cb5f22090000
 scripts/rql_desactiver.sh 367279e15d000000
 scripts/rql_diagnostic.sh 9f767826b41a0000
@@ -31,7 +31,6 @@ scripts/rql_opt_records.sh 462a4d095f000000
 scripts/rql_opt_resume.sh 00dc302e63000000
 scripts/rql_opt_sport.sh a89da7625c000000
 scripts/rql_opt_telephones.sh 842fe4a261000000
-scripts/rql_opt_trajet.sh 3bb091d759000000
 scripts/rql_opt_turbo.sh a808a81c63000000
 scripts/rql_opt_zonerouge.sh abe50a806d000000
 scripts/rql_opt_zoom.sh 220ed0ec5d000000
