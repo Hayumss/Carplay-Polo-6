@@ -104,6 +104,15 @@ fi
     grep -E 'transcode|cluster stream|zoom|started|settled|start failed' < $l | tail -50
   done
   echo
+  echo "== Vue du cockpit"
+  echo "vue (n vue preset) : $(cat /dev/shmem/mst2-cluster-nav-view 2>/dev/null || echo absent)"
+  for l in $DATA/log.1 $DATA/log /dev/shmem/mst2-cluster-nav.log; do
+    [ -f $l ] || continue
+    echo "-- $l"
+    grep -E -i 'cockpit view|data ?rate|cluster map|cluster stream|transcode' < $l | tail -80
+  done
+  echo
+
   echo "== Pochette et alertes"
   echo "alerte (n type valeur seuil) : $(cat /dev/shmem/mst2-cluster-nav-alert 2>/dev/null || echo absent)"
   for l in $DATA/log.1 $DATA/log /dev/shmem/mst2-cluster-nav.log; do

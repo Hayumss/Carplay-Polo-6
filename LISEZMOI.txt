@@ -47,6 +47,15 @@ contact mis (moteur allume de preference).
      compte-tours et les infos moteur.
    - Tout marche ? Attends 1 minute, puis "3. Mettre en definitif".
 
+Nouveau dans la 1.6 (version de test, pas encore essayee en voiture) :
+  - Mode sport : puissance, chronos 0-100 et 100-200, G, temperatures.
+  - Courbe de puissance a la fin d'un run, en mode sport.
+  - Profils en un clic : Quotidien, Run, Minimal.
+  - Accueil anime quand CarPlay demarre. Il ne rejoue pas si le telephone revient en
+    moins de 10 minutes. A decocher dans RQL_menu si tu n'en veux pas.
+  - Les options sont prises en compte tout de suite, sans redemarrer (sauf carte, fluidite,
+    zoom, image et accueil : au prochain branchement du telephone).
+
 Les options se cochent dans RQL_menu : reste appuye sur une option pour la cocher ou la
 decocher. Apres un demarrage, attends 1 minute avant de
 redemarrer encore.

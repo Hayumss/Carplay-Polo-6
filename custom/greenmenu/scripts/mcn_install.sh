@@ -66,6 +66,14 @@ if [ $ok != 1 ]; then
   exit 1
 fi
 [ -e $MCN/mode ] || echo auto > $MCN/mode
+if [ -s $SRC/accueil.h264 ]; then
+  if mcn_put $SRC/accueil.h264 $MCN/accueil.h264 644; then
+    mcn_put_commit $MCN/accueil.h264
+  else
+    echo "The welcome recording could not be copied; everything else is installed."
+  fi
+  rm -f $MCN/accueil.h264.new
+fi
 
 mcn_mount_rw
 mcn_rewrite $HMI_SH mcn_strip_block mcn_hmi_with_block $SRC/runHMI.block &&

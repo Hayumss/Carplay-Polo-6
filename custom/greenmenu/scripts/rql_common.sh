@@ -20,6 +20,7 @@ coche() {
     comptetours) [ -e $DATA/revbar -a ! -e $DATA/revbar-nobar ] ;;
     infos) [ -e $DATA/revbar -a ! -e $DATA/revbar-noinfo ] ;;
     musique) [ -e $DATA/revbar -a ! -e $DATA/revbar-nomusic ] ;;
+    sport) [ -e $DATA/revbar -a -e $DATA/revbar-sport ] ;;
     zonerouge) [ ! -e $DATA/revbar-nowarm ] ;;
     image) [ ! -e $DATA/image-legere ] ;;
     resume) [ -e $DATA/revbar -a ! -e $DATA/revbar-nostats ] ;;
@@ -29,6 +30,7 @@ coche() {
     carte) [ "$(cat $DATA/mode 2>/dev/null)" != arrows ] ;;
     fluidite) [ "$(cat $DATA/fps 2>/dev/null)" != 20 ] ;;
     zoom) [ -s $DATA/zoom ] ;;
+    accueil) [ -s $DATA/accueil.h264 -a ! -e $DATA/accueil-non ] ;;
     *) false ;;
   esac
 }
@@ -46,6 +48,7 @@ liste_options() {
   ligne comptetours "Compte-tours en haut du cockpit"
   ligne infos "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
   ligne musique "Musique a droite (pochette, titre, artiste)"
+  ligne sport "Mode sport (puissance, chronos 0-100 / 100-200, G, temperatures)"
   ligne zonerouge "Zone rouge plus basse tant que l'huile est froide"
   ligne resume "Resume du trajet quand tu passes sur P"
   ligne records "Mes records a cote du resume (vitesse, 0 a 100, eco)"
@@ -56,6 +59,7 @@ liste_options() {
   ligne carte "Carte du telephone (sinon fleches d'origine)"
   ligne fluidite "Fluidite maxi, 25 images/s (sinon 20)"
   ligne zoom "Zoom arriere x1,25 (plus de carte, moins fluide)"
+  ligne accueil "Accueil anime quand CarPlay demarre"
   echo "    Couleur : $(couleur)"
 }
 
@@ -77,6 +81,10 @@ change() {
         rm -f $DATA/revbar
       else [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
+    sport)
+      if coche sport; then rm -f $DATA/revbar-sport
+      else touch $DATA/revbar-sport; [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
+      fi ;;
     zonerouge) coche zonerouge && touch $DATA/revbar-nowarm || rm -f $DATA/revbar-nowarm ;;
     records) coche records && touch $DATA/revbar-norecords || rm -f $DATA/revbar-norecords ;;
     boite) coche boite && touch $DATA/revbar-noboite || rm -f $DATA/revbar-noboite ;;
@@ -90,6 +98,7 @@ change() {
     image) coche image && touch $DATA/image-legere || rm -f $DATA/image-legere ;;
     carte) coche carte && echo arrows > $DATA/mode || echo auto > $DATA/mode ;;
     fluidite) coche fluidite && echo 20 > $DATA/fps || echo 25 > $DATA/fps ;;
+    accueil) coche accueil && touch $DATA/accueil-non || rm -f $DATA/accueil-non ;;
     zoom) coche zoom && rm -f $DATA/zoom || echo 1250 > $DATA/zoom ;;
     couleur)
       _cl=$(cat $DATA/revbar-color 2>/dev/null)
@@ -97,7 +106,45 @@ change() {
       echo $_cl > $DATA/revbar-color ;;
   esac
   sync
-  echo "Options (au prochain demarrage) :"
+  case $1 in
+    carte|fluidite|zoom|image|accueil)
+      echo "Enregistre. S'applique au prochain branchement du telephone"
+      echo "(debranche / rebranche), pas besoin de redemarrer l'autoradio." ;;
+    *)
+      echo "Enregistre et actif tout de suite (1 a 2 secondes), sans redemarrer."
+      echo "(si tout etait decoche avant : rebranche le telephone une fois)" ;;
+  esac
+  echo "Garde en memoire a chaque demarrage."
+  echo
+  echo "Options :"
+  echo
+  liste_options
+}
+
+profil() {
+  ok_installe || { pas_installe; return 1; }
+  [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
+  rm -f $DATA/revbar-nobar $DATA/revbar-noinfo $DATA/revbar-nomusic $DATA/revbar-nostats \
+        $DATA/revbar-sport $DATA/revbar-nowarm $DATA/revbar-norecords \
+        $DATA/revbar-noboite $DATA/revbar-noturbo
+  case $1 in
+    quotidien)
+      _t="Quotidien : compte-tours, infos moteur, musique, resume, records, alertes" ;;
+    run)
+      touch $DATA/revbar-sport $DATA/revbar-noinfo $DATA/revbar-nomusic
+      _t="Run : compte-tours, mode sport (puissance, chronos, courbe), resume, records, alertes" ;;
+    minimal)
+      touch $DATA/revbar-nobar $DATA/revbar-noinfo $DATA/revbar-nomusic $DATA/revbar-nostats \
+            $DATA/revbar-norecords
+      _t="Minimal : juste la carte (les alertes boite et turbo restent, par securite)" ;;
+  esac
+  echo $1 > $DATA/profil
+  sync
+  echo "Profil $_t"
+  echo "Actif tout de suite (1 a 2 secondes), sans redemarrer. Garde en memoire."
+  echo "Tu peux ensuite cocher / decocher chaque option a la main."
+  echo
+  echo "Options :"
   echo
   liste_options
 }

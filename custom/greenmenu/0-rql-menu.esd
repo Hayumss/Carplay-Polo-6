@@ -23,7 +23,29 @@ keyValue
 
 keyValue
     value   String sys 0x00000000 0
-    label   "Options - reste appuye pour cocher / decocher (au prochain demarrage) :"
+    label   "Profils en un clic (actif tout de suite) :"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_quotidien.sh"
+    label   "Profil Quotidien (infos moteur, musique, resume)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_run.sh"
+    label   "Profil Run (mode sport, chronos, courbe de puissance)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_minimal.sh"
+    label   "Profil Minimal (juste la carte)"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   ""
+    poll    0
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Options - reste appuye pour cocher / decocher (actif tout de suite) :"
     poll    0
 
 script
@@ -37,6 +59,10 @@ script
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_musique.sh"
     label   "Musique a droite (pochette, titre, artiste)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_sport.sh"
+    label   "Mode sport (puissance, chronos 0-100 / 100-200, G, temperatures)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zonerouge.sh"
@@ -69,6 +95,10 @@ script
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_turbo.sh"
     label   "Turbo a refroidir avant de couper (compte a rebours sur P)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_accueil.sh"
+    label   "Accueil anime quand CarPlay demarre"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_image.sh"
