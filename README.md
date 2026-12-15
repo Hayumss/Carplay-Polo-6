@@ -9,8 +9,8 @@ Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
 chose : prends n'importe lequel.
 
 > **RQL 1.7 = version de test.** Elle passe tous les tests sur PC mais n'a pas encore roule dans
-> une voiture. Pour la version eprouvee, prends la **1.5** dans Releases. L'installation se fait en
-> essai : si quelque chose ne va pas, redemarre l'autoradio et tout revient d'origine.
+> une voiture. L'installation se fait en essai : si quelque chose ne va pas, redemarre l'autoradio
+> et tout revient d'origine.
 
 > **Android Auto : jamais essaye en vrai**, je n'ai pas de telephone Android. Si tu l'essaies,
 > dis-moi sur le Discord si ca marche.
