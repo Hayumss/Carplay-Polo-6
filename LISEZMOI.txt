@@ -61,14 +61,24 @@ Android Auto n'a encore jamais ete essaye en vrai : dis-nous sur le Discord si c
 A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
 a la voiture : sa carte s'affiche, mais sans les fleches.
 
+Nouveau dans la 1.7.6 :
+  - La courbe de puissance s'affiche apres chaque run termine (0-100, 80-120, 100-200), record
+    ou pas, meme si tu roules tranquillement.
+  - Faux depart : un coup de frein remet les chronos en cours a zero. Pour le 0-100, arrete-toi
+    et repars.
+  - Turbo chaud : le message sur P sort apres une conduite sportive meme avec des pauses entre les
+    accelerations, et il s'affiche aussi par-dessus la courbe de puissance.
+  - Bilan sport sur P : carburant consomme et conso moyenne, comme dans le resume normal.
+  - Les chronos attendent plus longtemps : 60 s pour 0-100 et 80-120, 120 s pour 100-200.
+  - Pour fermer la courbe : leve le pied, puis pied a fond. Le OK du volant ne la ferme pas.
+
 Nouveau dans la 1.7.2 :
   - Plus de bandeau trajet en bas (km, arrivee, temps) : il faisait doublon avec Plans et
     Google Maps, qui l'affichent deja.
 
 Nouveau dans la 1.7 :
   - Un seul paquet pour CarPlay et Android Auto, avec le choix a l'installation.
-  - La courbe de puissance reste jusqu'a ce que tu la fermes : une touche du volant, ou pied
-    a fond.
+  - La courbe de puissance reste jusqu'a ce que tu la fermes, pied a fond.
   - Mode sport : voyant A FROID / PRETE / CHAUD (huile, boite, eau).
   - Mode sport, sur P : bilan sport (chronos, derniere courbe, maxi, temperatures).
   - Mode sport place plus haut sur le cockpit, nouvel accueil CarPlay.
