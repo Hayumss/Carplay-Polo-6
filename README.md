@@ -124,6 +124,5 @@ Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.
 
 ## Licence et credits
 
-Le cockpit RQL est une version modifiee de [mst2-cluster-nav](https://github.com/perkthefox/mst2-cluster-nav)
-d'Anton Perk, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) :
+Le cockpit RQL est base sur un projet open-source, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) :
 meme licence ici, pas de vente. Licence de la MIB STD2 Toolbox : dossier `licences`.
