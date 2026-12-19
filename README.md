@@ -12,8 +12,8 @@ chose : prends n'importe lequel.
 > apres chaque run et les chronos remis a zero au frein (pas encore essayes en voiture). L'installation se fait toujours en essai : si quelque
 > chose ne va pas, redemarre l'autoradio et tout revient d'origine.
 
-> **Android Auto : jamais essaye en vrai**, je n'ai pas de telephone Android. Si tu l'essaies,
-> dis-moi sur le Discord si ca marche.
+> **Android Auto : confirme**, ca fonctionne avec un vrai telephone Android. Un souci ? Dis-le sur
+> le Discord.
 
 ## Gratuit, pour toute la communaute
 

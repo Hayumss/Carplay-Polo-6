@@ -56,7 +56,7 @@ contact mis (moteur allume de preference).
 Changer de telephone plus tard : RQL_menu -> "Telephones : choix suivant", puis redemarre.
 Pas besoin de reinstaller.
 
-Android Auto n'a encore jamais ete essaye en vrai : dis-nous sur le Discord si ca marche.
+Android Auto : confirme, ca fonctionne avec un vrai telephone. Un souci ? Dis-le sur le Discord.
 
 A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
 a la voiture : sa carte s'affiche, mais sans les fleches.
