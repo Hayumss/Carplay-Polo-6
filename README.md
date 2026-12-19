@@ -8,7 +8,7 @@ Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
 [Android-Auto-Polo-6](https://github.com/Hayumss/Android-Auto-Polo-6) contiennent exactement la meme
 chose : prends n'importe lequel.
 
-> **RQL 1.7.6** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
+> **RQL 1.7.8** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
 > apres chaque run et les chronos remis a zero au frein (pas encore essayes en voiture). L'installation se fait toujours en essai : si quelque
 > chose ne va pas, redemarre l'autoradio et tout revient d'origine.
 

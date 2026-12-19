@@ -61,6 +61,16 @@ Android Auto : confirme, ca fonctionne avec un vrai telephone. Un souci ? Dis-le
 A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
 a la voiture : sa carte s'affiche, mais sans les fleches.
 
+Nouveau dans la 1.7.8 :
+  - Zoom arriere : si l'autoradio prend du retard, il saute les vieilles images et montre la plus
+    recente. Avec le zoom, la carte est demandee a 20 images/s avec "Fluidite maxi", sinon a 15.
+    Pas encore essaye en voiture.
+
+Nouveau dans la 1.7.7 :
+  - Zoom arriere : l'image du cockpit est preparee plus vite. Avec le zoom, la carte pouvait
+    tomber a 4 images par seconde et prendre du retard. Pas encore essaye en voiture : si ca
+    traine encore, decoche "Zoom arriere x1,25" puis rebranche le telephone.
+
 Nouveau dans la 1.7.6 :
   - La courbe de puissance s'affiche apres chaque run termine (0-100, 80-120, 100-200), record
     ou pas, meme si tu roules tranquillement.
