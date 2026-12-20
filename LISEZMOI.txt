@@ -59,6 +59,10 @@ Android Auto : confirme, ca fonctionne avec un vrai telephone. Un souci ? Dis-le
 A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
 a la voiture : sa carte s'affiche, mais sans les fleches.
 
+Nouveau dans la 1.7.10 :
+  - Compte-tours et mode sport en Android Auto : corriges. Ils s'affichent maintenant par-dessus
+    la carte, comme en CarPlay (en 1.7.9 l'incrustation restait invisible en Android Auto).
+
 Nouveau dans la 1.7.9 :
   - Compte-tours et mode sport aussi en Android Auto (avant, seulement en CarPlay). Pas encore
     essaye en voiture.
@@ -138,4 +142,4 @@ Puis, pour enlever la toolbox : MIB STD2 Toolbox -> Update_and_Uninstall -> Unin
 
 Licence de la MIB STD2 Toolbox : dossier "licences".
 
-Le cockpit RQL est une version modifiee de mst2-cluster-nav d'Anton Perk, licence CC BY-NC-SA 4.0 : meme licence ici, pas de vente.
+Pas de vente.

@@ -7,7 +7,7 @@ Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
 [Android-Auto-Polo-6](https://github.com/Hayumss/Android-Auto-Polo-6) contiennent exactement la meme
 chose : prends n'importe lequel.
 
-> **RQL 1.7.9** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
+> **RQL 1.7.10** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
 > apres chaque run et les chronos remis a zero au frein (pas encore essayes en voiture). L'installation se fait toujours en essai : si quelque
 > chose ne va pas, redemarre l'autoradio et tout revient d'origine.
 
@@ -123,5 +123,4 @@ Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.
 
 ## Licence et credits
 
-Le cockpit RQL est une version modifiee de mst2-cluster-nav d'Anton Perk, licence CC BY-NC-SA 4.0 :
-meme licence ici, pas de vente. Licence de la MIB STD2 Toolbox : dossier `licences`.
+Pas de vente. Licence de la MIB STD2 Toolbox : dossier `licences`.
