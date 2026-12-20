@@ -2,8 +2,7 @@ RQL - CarPlay et Android Auto sur le Virtual Cockpit (VW Polo AW, MIB2 Standard)
 ================================================================================
 
 Tout est dans ce paquet : la MIB STD2 Toolbox et RQL. Une seule carte SD, pour CarPlay et
-Android Auto : tu choisis au moment d'installer (CarPlay seulement, Android Auto seulement,
-ou les deux).
+Android Auto : tu choisis au moment d'installer (CarPlay seulement ou Android Auto seulement).
 
 Discord : https://discord.gg/gAr964KJsX
   Une question ? Le mieux est de passer par le Discord.
@@ -42,10 +41,9 @@ contact mis (moteur allume de preference).
    - Ferme puis rouvre le Green Menu : MIB STD2 Toolbox -> Customization -> RQL_menu.
    - "1. Verifier la compatibilite" : compare les fichiers de ton autoradio a ceux pour
      lesquels RQL est fait. Ne change rien. S'il dit PAS COMPATIBLE, n'installe pas.
-   - "2. Installer en essai : pour quel telephone ?" : appuie sur UN des trois boutons :
+   - "2. Installer en essai : pour quel telephone ?" : appuie sur UN des deux boutons :
        "Installer pour CarPlay seulement (iPhone)"
        "Installer pour Android Auto seulement"
-       "Installer pour les deux" (par exemple deux conducteurs, deux telephones)
      Le telephone que tu ne choisis pas marche comme avant, avec le cockpit d'origine.
    - "Redemarrer l'autoradio". Ce demarrage est un ESSAI : si quelque chose ne va pas,
      redemarre et tout revient d'origine.
@@ -60,6 +58,11 @@ Android Auto : confirme, ca fonctionne avec un vrai telephone. Un souci ? Dis-le
 
 A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
 a la voiture : sa carte s'affiche, mais sans les fleches.
+
+Nouveau dans la 1.7.9 :
+  - Compte-tours et mode sport aussi en Android Auto (avant, seulement en CarPlay). Pas encore
+    essaye en voiture.
+  - Diagnostic : liste en plus les modules et les services de la voiture presents sur l'autoradio.
 
 Nouveau dans la 1.7.8 :
   - Zoom arriere : si l'autoradio prend du retard, il saute les vieilles images et montre la plus
@@ -135,5 +138,6 @@ Puis, pour enlever la toolbox : MIB STD2 Toolbox -> Update_and_Uninstall -> Unin
 
 Licence de la MIB STD2 Toolbox : dossier "licences".
 
-Le cockpit RQL est base sur un projet open-source, licence CC BY-NC-SA 4.0
+Le cockpit RQL est une version modifiee de mst2-cluster-nav, d'Anton Perk
+(https://github.com/perkthefox/mst2-cluster-nav), licence CC BY-NC-SA 4.0
 (https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) : meme licence ici, pas de vente.

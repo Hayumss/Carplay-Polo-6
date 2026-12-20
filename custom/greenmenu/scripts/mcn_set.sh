@@ -72,6 +72,22 @@ case "$1" in
       echo "### firmware files against $card/custom/mst2-cluster-nav/firmware.list"
       mcn_check_firmware $card/custom/mst2-cluster-nav/firmware.list 2>&1 &&
         echo "all as the mod was made and tested for"
+      echo "### bundles.properties"
+      cat $BUNDLES 2>&1
+      echo "### DSI car interfaces in the HMI jars (park / assist / radar / distance / vehicle)"
+      for j in /tsd/hmi/HMI/jar/*.jar; do
+        [ -e "$j" ] || continue
+        strings "$j" 2>/dev/null | grep -oE 'org/dsi/ifc/[A-Za-z0-9/_]+' |
+          grep -iE 'park|pdc|pla|assist|radar|acc|umfeld|umgebung|distance|abstand|front|collision|vehicle|kombi|drive|travel|proximit'
+      done 2>/dev/null | sort -u 2>/dev/null
+      echo "### all DSI interfaces seen in the HMI jars"
+      for j in /tsd/hmi/HMI/jar/*.jar; do
+        [ -e "$j" ] || continue
+        strings "$j" 2>/dev/null | grep -oE 'org/dsi/ifc/[A-Za-z0-9/_]+'
+      done 2>/dev/null | sort -u 2>/dev/null
+      echo "### persistence / datapool listing"
+      ls -l /tsd/etc/persistence 2>&1
+      ls -l /tsd/var/datapool 2>&1
     } > $out
     cp /dev/shmem/iap2_carplay.log $card/mst2-cluster-nav-iap2.log 2>/dev/null
     echo "Saved $out"

@@ -30,10 +30,6 @@ script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_installer_android.sh"
     label   "2. Installer pour Android Auto seulement"
 
-script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_installer_deux.sh"
-    label   "2. Installer pour les deux (CarPlay et Android Auto)"
-
 keyValue
     value   String sys 0x00000000 0
     label   "Ensuite : redemarre, branche le telephone, puis :"
@@ -81,7 +77,7 @@ keyValue
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_telephones.sh"
-    label   "Telephones : choix suivant (CarPlay, Android Auto, les deux)"
+    label   "Telephones : choix suivant (CarPlay ou Android Auto)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_comptetours.sh"

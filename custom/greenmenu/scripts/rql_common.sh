@@ -114,8 +114,7 @@ change() {
       else rm -f $DATA/revbar-no$1; [ -e $DATA/revbar ] || echo 7000 > $DATA/revbar
       fi ;;
     telephones)
-      case $(telephones) in carplay) choisir_telephones android ;; android) choisir_telephones deux ;;
-        *) choisir_telephones carplay ;; esac ;;
+      case $(telephones) in carplay) choisir_telephones android ;; *) choisir_telephones carplay ;; esac ;;
     zonerouge) coche zonerouge && touch $DATA/revbar-nowarm || rm -f $DATA/revbar-nowarm ;;
     records) coche records && touch $DATA/revbar-norecords || rm -f $DATA/revbar-norecords ;;
     boite) coche boite && touch $DATA/revbar-noboite || rm -f $DATA/revbar-noboite ;;

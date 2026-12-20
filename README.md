@@ -1,14 +1,13 @@
 # RQL - CarPlay et Android Auto sur le Virtual Cockpit (VW Polo AW)
 
 Contenu de la carte SD : MIB STD2 Toolbox + RQL. **Un seul paquet pour CarPlay et Android Auto** :
-au moment d'installer, dans la voiture, tu choisis **CarPlay seulement**, **Android Auto seulement**
-ou **les deux** (deux conducteurs, deux telephones). Ca se change ensuite dans le menu, sans reinstaller.
+au moment d'installer, dans la voiture, tu choisis **CarPlay seulement** ou **Android Auto seulement**. Ca se change ensuite dans le menu, sans reinstaller.
 
 Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
 [Android-Auto-Polo-6](https://github.com/Hayumss/Android-Auto-Polo-6) contiennent exactement la meme
 chose : prends n'importe lequel.
 
-> **RQL 1.7.8** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
+> **RQL 1.7.9** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
 > apres chaque run et les chronos remis a zero au frein (pas encore essayes en voiture). L'installation se fait toujours en essai : si quelque
 > chose ne va pas, redemarre l'autoradio et tout revient d'origine.
 
@@ -45,7 +44,7 @@ Merci a tous ceux qui soutiennent le projet !
 
 - Polo AW avec le **Virtual Cockpit**
 - Autoradio **MIB2 Standard avec navigation** (2 lecteurs SD), version **MST2_EU_VW_ZR_P0478T** ou **MST2_EU_VW_ZR_P0480T**
-- Un **iPhone** (CarPlay) ou un **telephone Android** avec **Android Auto**, ou les deux
+- Un **iPhone** (CarPlay) ou un **telephone Android** avec **Android Auto**
 - **VCDS + cable + PC**, pour activer le Green Menu
 - Une **carte SD** (FAT32)
 
@@ -88,7 +87,7 @@ Tout se coche ou se decoche dans RQL_menu.
 4. Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu -> Copy custom...
 5. Fermer / rouvrir le Green Menu -> Customization -> RQL_menu :
    1. Verifier la compatibilite
-   2. Installer en essai : **CarPlay seulement**, **Android Auto seulement** ou **les deux**,
+   2. Installer en essai : **CarPlay seulement** ou **Android Auto seulement**,
       puis redemarrer
    3. Branche le telephone et lance ta navigation. Tout marche ? Attends 1 minute, puis
       "3. Mettre en definitif"
@@ -124,5 +123,6 @@ Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.
 
 ## Licence et credits
 
-Le cockpit RQL est base sur un projet open-source, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) :
+Le cockpit RQL est une version modifiee de [mst2-cluster-nav](https://github.com/perkthefox/mst2-cluster-nav)
+d'Anton Perk, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) :
 meme licence ici, pas de vente. Licence de la MIB STD2 Toolbox : dossier `licences`.
