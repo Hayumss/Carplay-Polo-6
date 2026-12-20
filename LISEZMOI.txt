@@ -138,6 +138,4 @@ Puis, pour enlever la toolbox : MIB STD2 Toolbox -> Update_and_Uninstall -> Unin
 
 Licence de la MIB STD2 Toolbox : dossier "licences".
 
-Le cockpit RQL est une version modifiee de mst2-cluster-nav, d'Anton Perk
-(https://github.com/perkthefox/mst2-cluster-nav), licence CC BY-NC-SA 4.0
-(https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr) : meme licence ici, pas de vente.
+Le cockpit RQL est une version modifiee de mst2-cluster-nav d'Anton Perk, licence CC BY-NC-SA 4.0 : meme licence ici, pas de vente.
