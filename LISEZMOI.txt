@@ -59,6 +59,11 @@ Android Auto : confirme, ca fonctionne avec un vrai telephone. Un souci ? Dis-le
 A savoir : les fleches a droite marchent avec Plans et Google Maps. Waze n'envoie pas ces infos
 a la voiture : sa carte s'affiche, mais sans les fleches.
 
+Nouveau dans la 1.7.11 :
+  - Turbo a refroidir : le rappel "laisse tourner le moteur avant de couper" s'affiche maintenant
+    meme apres un retour tranquille. Avant, la chaleur accumulee par le turbo se vidait trop vite
+    en roulant et le message n'arrivait jamais si tu finissais ton trajet calmement.
+
 Nouveau dans la 1.7.10 :
   - Compte-tours et mode sport en Android Auto : corriges. Ils s'affichent maintenant par-dessus
     la carte, comme en CarPlay (en 1.7.9 l'incrustation restait invisible en Android Auto).
