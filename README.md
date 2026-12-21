@@ -42,7 +42,7 @@ Merci a tous ceux qui soutiennent le projet !
 
 ## Ce qu'il faut
 
-- Polo AW avec le **Virtual Cockpit**
+- **Polo 6 (AW)** avec le **Virtual Cockpit** et l'autoradio **MIB2** (en gros les Polo d'environ **2018 a 2021**, avant le restylage ; les plus recentes ont le **MIB3**, non compatible)
 - Autoradio **MIB2 Standard avec navigation** (2 lecteurs SD), version **MST2_EU_VW_ZR_P0478T** ou **MST2_EU_VW_ZR_P0480T**
 - Un **iPhone** (CarPlay) ou un **telephone Android** avec **Android Auto**
 - **VCDS + cable + PC**, pour activer le Green Menu
