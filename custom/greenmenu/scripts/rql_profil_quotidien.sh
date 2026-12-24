@@ -1,4 +1,2 @@
 #!/bin/ksh
-. /tsd/etc/persistence/esd/scripts/rql_common.sh
-titre "Profil Quotidien"
-profil quotidien
+ksh /tsd/etc/persistence/esd/scripts/rql_options.sh profil quotidien

@@ -1,4 +1,2 @@
 #!/bin/ksh
-. /tsd/etc/persistence/esd/scripts/rql_common.sh
-titre "Infos moteur"
-change infos
+ksh /tsd/etc/persistence/esd/scripts/rql_options.sh option infos

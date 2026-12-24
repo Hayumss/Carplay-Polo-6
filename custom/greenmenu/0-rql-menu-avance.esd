@@ -1,12 +1,12 @@
 screen RQL_avance RQL_menu
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/util_reboot.sh"
-    label   "Redemarrer l'autoradio"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_compatibilite.sh"
+    label   "Verifier la compatibilite (ne change rien)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_diagnostic.sh"
-    label   "Enregistrer un diagnostic + fichiers de l'autoradio sur la carte SD (sans donnees perso)"
+    label   "Enregistrer un diagnostic sur la carte SD (sans donnees perso)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_records_zero.sh"
@@ -22,5 +22,5 @@ script
     label   "Desactiver le cockpit RQL"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_tout_desinstaller.sh"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_desinstaller.sh"
     label   "TOUT DESINSTALLER (cockpit RQL et menu RQL, retour d'origine)"

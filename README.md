@@ -1,126 +1,69 @@
-# RQL - CarPlay et Android Auto sur le Virtual Cockpit (VW Polo AW)
+# RQL 2.0 BETA - CarPlay et Android Auto sur le Virtual Cockpit (VW Polo AW)
 
-Contenu de la carte SD : MIB STD2 Toolbox + RQL. **Un seul paquet pour CarPlay et Android Auto** :
-au moment d'installer, dans la voiture, tu choisis **CarPlay seulement** ou **Android Auto seulement**. Ca se change ensuite dans le menu, sans reinstaller.
+> **Ceci est une version BETA, pour ceux qui veulent tester.** Elle a encore des defauts connus.
+> Tu veux du stable ? Prends la **[1.7.11](../../releases/tag/v1.7.11)**, elle reste en ligne et
+> c'est toujours la version conseillee.
 
 Les depots [Carplay-Polo-6](https://github.com/Hayumss/Carplay-Polo-6) et
 [Android-Auto-Polo-6](https://github.com/Hayumss/Android-Auto-Polo-6) contiennent exactement la meme
-chose : prends n'importe lequel.
+beta : prends n'importe lequel.
 
-> **RQL 1.7.11** : la 1.7, essayee en voiture avec CarPlay, sans le bandeau trajet et avec la courbe
-> apres chaque run et les chronos remis a zero au frein (pas encore essayes en voiture). L'installation se fait toujours en essai : si quelque
-> chose ne va pas, redemarre l'autoradio et tout revient d'origine.
+## Nouveau dans la 2.0
 
-> **Android Auto : confirme**, ca fonctionne avec un vrai telephone Android. Un souci ? Dis-le sur
-> le Discord.
+- **Tout le cockpit reecrit**
+- **Menu RQL tactile** sur l'ecran central, a la place du Green Menu une fois installe
+- **Radars de stationnement** avant et arriere sur le cockpit (a activer dans le menu)
+- **Mode Circuit** : chronos 0-100, 80-120 et 100-200, avec les records
+- **Diagnostic** plus complet, pour trouver les pannes plus vite
 
-## Gratuit, pour toute la communaute
+## Defauts connus
 
-Ce projet est et restera **gratuit** : je ne veux pas le vendre, car je souhaite que toute la
-communaute puisse en profiter.
-
-Si le projet t'a aide et que tu veux le soutenir, tu peux faire un **don** (libre, sans obligation) :
-
-[![Faire un don via PayPal](https://img.shields.io/badge/PayPal-Faire%20un%20don-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/callmehayums)
-
-Merci a tous ceux qui soutiennent le projet !
-
-## Discord
-
-**https://discord.gg/gAr964KJsX**
-
-- Une question ? Le mieux est de passer par le Discord.
-- Je realise aussi des **scripts personnalises et uniques (payants)** pour les Polo :
-  CarPlay, Android Auto ou tout autre script. Demande sur le Discord.
-
-## Videos de l'installation
-
-- [Etape 1](https://youtube.com/shorts/q8aKespAlyg)
-- [Etape 2](https://youtu.be/oHZrEU40D3k)
-- [Etape 3](https://youtu.be/bUIkfIEyZKI)
-- [Etape 4](https://youtube.com/shorts/qKgQxyIqov4)
+- **La musique ne s'affiche pas** avec CarPlay (ni titre, ni pochette, ni sur le compteur
+  d'origine). La cause est en cours de recherche.
+- Les **fleches de direction** avec CarPlay risquent de manquer aussi.
+- **Android Auto n'a pas encore ete essaye en voiture** avec cette version.
+- Essayee en voiture sur **une seule Polo** pour l'instant (autoradio P0478T, iPhone). La P0480T est
+  acceptee et verifiee sur PC, mais pas encore en voiture.
 
 ## Ce qu'il faut
 
-- **Polo 6 (AW)** avec le **Virtual Cockpit** et l'autoradio **MIB2** (en gros les Polo d'environ **2018 a 2021**, avant le restylage ; les plus recentes ont le **MIB3**, non compatible)
-- Autoradio **MIB2 Standard avec navigation** (2 lecteurs SD), version **MST2_EU_VW_ZR_P0478T** ou **MST2_EU_VW_ZR_P0480T**
-- Un **iPhone** (CarPlay) ou un **telephone Android** avec **Android Auto**
-- **VCDS + cable + PC**, pour activer le Green Menu
-- Une **carte SD** (FAT32)
+- **Polo 6 (AW)** avec le **Virtual Cockpit** et l'autoradio **MIB2 Standard avec navigation**
+- Version **MST2_EU_VW_ZR_P0478T** ou **MST2_EU_VW_ZR_P0480T** (le MIB3 n'est pas compatible)
+- Une **carte SD** de 32 Go au plus, en **FAT32** et **vide**
 
-Pas sur de ta version ? Le bouton "1. Verifier la compatibilite" du menu RQL controle tout avant d'installer.
+Toute autre version d'autoradio est refusee, sans rien changer.
 
-## Ce que fait RQL
+## Installer la beta
 
-La carte du telephone (Waze, Plans, Google Maps) sur le Virtual Cockpit, et autour d'elle :
+**Tu as deja RQL 1.7 :**
 
-- **Compte-tours** en haut du cockpit, avec zone rouge (plus basse tant que l'huile est froide)
-- **Infos moteur** a gauche : huile moteur, huile de boite, eau, couple, turbo, batterie
-- **Musique** a droite : pochette, titre et artiste du morceau en cours
-- **Accueil anime** quand CarPlay demarre, pendant que la carte se charge (CarPlay)
-- **Fleches de direction** a droite, qui glissent par-dessus la musique avant un virage : fleche,
-  distance, rue (CarPlay, avec Plans et Google Maps ; Waze n'envoie pas ces infos a la voiture)
-- **Mode sport** : puissance, chronos 0-100 et 100-200, G, temperatures, et un voyant
-  A FROID / PRETE / CHAUD (nouveau, 1.7)
-- **Courbe de puissance** apres chaque run termine (0-100, 80-120, 100-200), en mode sport, record ou
-  pas : elle reste jusqu'a ce que tu la fermes, pied a fond (leve d'abord le pied)
-- **Bilan sport** quand tu passes sur P en mode sport : chronos, derniere courbe, maxi du trajet,
-  temperatures (nouveau, 1.7)
-- **Profils en un clic** : Quotidien, Run ou Minimal
-- **Resume du trajet** quand tu passes sur P : vitesse max, 0 a 100, virage et freinage max,
-  regime, turbo et couple max, conso, distance, duree, moyenne, carburant, badge ECO / NORMAL / SPORTIF
-- **Mes records** : vitesse max, 0 a 100 et meilleure conso, en or quand tu les bats
-- **Alerte boite chaude (DQ200)** quand tu restes arrete en D avec la boite chaude
-- **Turbo a refroidir** : compte a rebours sur P avant de couper le moteur
-- **Couleur** au choix, **image nette**, **fluidite** 25 images/s, **zoom arriere**,
-  ou les **fleches d'origine** a la place de la carte
+1. Telecharge `RQL-carte-SD-2.0-beta.1.zip` dans **Releases**.
+2. Formate la carte SD en FAT32 (ca efface tout ce qu'il y a dessus), puis decompresse le zip a la
+   RACINE.
+3. Contact mis, carte dans **SD1** : Green Menu -> RQL_menu -> **MISE A JOUR depuis la carte SD**.
+4. **Redemarre l'autoradio**. Ce demarrage est un essai.
+5. Tout marche ? Attends 1 minute, puis **Mettre en definitif**. Sinon, redemarre : l'autoradio
+   revient d'origine.
 
-Tout se coche ou se decoche dans RQL_menu.
+**Premiere installation :** suis `LISEZMOI.txt`, partie "PREMIERE FOIS".
 
-## Installation
+## Revenir a la 1.7
 
-1. Telecharger `RQL-carte-SD` dans **Releases** (ou Code -> Download ZIP).
-2. Copier tout le contenu a la RACINE d'une carte SD en **FAT32 et VIDE** (formatee, voir plus bas)
-   (`metainfo2.txt` doit etre a la racine).
-3. Carte dans le lecteur SD1 : MENU 10 s -> Testmode -> Software update -> MIBStd2_Online_Approval.
-   L'autoradio redemarre.
-4. Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu -> Copy custom...
-5. Fermer / rouvrir le Green Menu -> Customization -> RQL_menu :
-   1. Verifier la compatibilite
-   2. Installer en essai : **CarPlay seulement** ou **Android Auto seulement**,
-      puis redemarrer
-   3. Branche le telephone et lance ta navigation. Tout marche ? Attends 1 minute, puis
-      "3. Mettre en definitif"
+1. Dans RQL_avance : **TOUT DESINSTALLER**, puis redemarre l'autoradio.
+2. Mets la **[1.7.11](../../releases/tag/v1.7.11)** sur une carte SD vide.
+3. Installe-la comme la premiere fois.
 
-Le telephone que tu n'as pas choisi marche comme avant, avec le cockpit d'origine.
-Les videos montrent une version plus ancienne : le choix du telephone n'y est pas encore.
+## Signaler un probleme
 
-Detail dans `LISEZMOI.txt`.
+Fais un diagnostic (menu RQL -> Systeme -> **Diagnostic**) avec le telephone branche, puis passe par
+le Discord : **https://discord.gg/gAr964KJsX**
 
-## Mettre a jour RQL
+N'envoie pas le dossier du diagnostic en public : il peut contenir des informations sur ta voiture.
 
-Tu as deja RQL (ou la toolbox) installe ? Pas besoin de refaire le Software update :
+## Gratuit
 
-1. Telecharger le nouveau `RQL-carte-SD` dans **Releases**.
-2. **Vider la carte SD** : il ne doit rien rester de l'ancienne version. Le plus simple est de
-   la **formater en FAT32** (clic droit sur la carte -> Formater -> Systeme de fichiers FAT32
-   -> Demarrer). Attention, ca efface tout ce qu'il y a dessus. Au-dela de 32 Go, Windows ne
-   propose pas FAT32 : prends une carte de 32 Go ou moins.
-   Puis decompresser le zip a la RACINE de la carte vide (`metainfo2.txt` doit etre a la racine).
-3. Contact mis, carte dans le lecteur **SD1** : Green Menu -> RQL_menu ->
-   **MISE A JOUR depuis la carte SD**. Tes options, tes records et ton choix de telephone sont gardes.
-4. **Redemarrer l'autoradio** (juste en dessous), branche le telephone, verifie que tout marche.
-5. Attends 1 minute, puis **3. Mettre en definitif**.
+Ce projet est et restera **gratuit**. Pas de vente. S'il t'a aide, un **don** libre fait plaisir :
 
-Pas de bouton "MISE A JOUR" dans ton menu (version 1.6.2 ou plus ancienne) ? Une derniere fois :
-Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu -> **Copy custom Green Engineering Menu
-screens and scripts to unit**, ferme et rouvre le Green Menu, puis reprends a l'etape 3.
+[![Faire un don via PayPal](https://img.shields.io/badge/PayPal-Faire%20un%20don-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/callmehayums)
 
-Changer de telephone plus tard : RQL_menu -> **Telephones : choix suivant**, puis redemarre.
-
-Installation refusee a cause de "dual navigation" ? Green Menu -> MIB STD2 Toolbox -> Customization -> Navigation -> **Disable dual navigation**, redemarre l'autoradio, puis refais **2. Installer en essai**.
-Autoradio pas compatible ? Suis le guide [MISE-A-JOUR-1.4.1.md](MISE-A-JOUR-1.4.1.md) pour envoyer ton diagnostic.
-
-## Licence et credits
-
-Pas de vente. Licence de la MIB STD2 Toolbox : dossier `licences`.
+Licence de la MIB STD2 Toolbox : dossier `licences`.

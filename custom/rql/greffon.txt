@@ -1,0 +1,4 @@
+# >>> RQL cockpit
+Bundle.Name.58 = RQL
+Bundle.Activator.58 = rql.Depart
+# <<< RQL cockpit

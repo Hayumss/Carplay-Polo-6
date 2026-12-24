@@ -1,3 +1,0 @@
-iMX6.SAL libmcn_sal.so
-iMX6.DispMg libmcn_dm.so
-child:mm-ipod libmcn_ipod.so

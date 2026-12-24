@@ -2,7 +2,7 @@ screen RQL_menu Customization
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_mise_a_jour.sh"
-    label   "MISE A JOUR depuis la carte SD (menu et cockpit, options gardees)"
+    label   "MISE A JOUR depuis la carte SD (installe aussi la premiere fois)"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/util_reboot.sh"
@@ -10,34 +10,12 @@ script
 
 keyValue
     value   String sys 0x00000000 0
-    label   ""
+    label   "Ensuite : branche le telephone, verifie que tout marche, attends 1 minute, puis :"
     poll    0
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_compatibilite.sh"
-    label   "1. Verifier la compatibilite (ne change rien)"
-
-keyValue
-    value   String sys 0x00000000 0
-    label   "2. Installer en essai : pour quel telephone ?"
-    poll    0
-
-script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_installer_carplay.sh"
-    label   "2. Installer pour CarPlay seulement (iPhone)"
-
-script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_installer_android.sh"
-    label   "2. Installer pour Android Auto seulement"
-
-keyValue
-    value   String sys 0x00000000 0
-    label   "Ensuite : redemarre, branche le telephone, puis :"
-    poll    0
-
-script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_activer.sh"
-    label   "3. Tout marche ? Mettre en definitif"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_definitif.sh"
+    label   "Tout marche ? Mettre en definitif"
 
 script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_etat.sh"
@@ -62,6 +40,10 @@ script
     label   "Profil Run (mode sport, chronos, courbe de puissance)"
 
 script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_circuit.sh"
+    label   "Profil Circuit (chronos et moteur, sans la carte)"
+
+script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_minimal.sh"
     label   "Profil Minimal (juste la carte)"
 
@@ -72,7 +54,7 @@ keyValue
 
 keyValue
     value   String sys 0x00000000 0
-    label   "Options - reste appuye pour cocher / decocher (actif tout de suite) :"
+    label   "Options - reste appuye pour cocher / decocher :"
     poll    0
 
 script
@@ -80,7 +62,7 @@ script
     label   "Telephones : choix suivant (CarPlay ou Android Auto)"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_comptetours.sh"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_compte_tours.sh"
     label   "Compte-tours en haut du cockpit"
 
 script
@@ -96,11 +78,15 @@ script
     label   "Fleches de direction a droite (Plans et Google Maps, pas Waze)"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_sport.sh"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_run.sh"
     label   "Mode sport (puissance, chronos 0-100 / 100-200, G, temperatures)"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zonerouge.sh"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_circuit.sh"
+    label   "Mode circuit (chronos, tout l'ecran)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zone_rouge.sh"
     label   "Zone rouge plus basse tant que l'huile est froide"
 
 script
@@ -112,6 +98,10 @@ script
     label   "Mes records a cote du resume (vitesse, 0 a 100, eco)"
 
 script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_capteurs.sh"
+    label   "Capteurs de parking (a l'essai : chiffres a verifier)"
+
+script
     value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_couleur.sh"
     label   "Couleur suivante (rouge, bleu, blanc, orange, violet, vert, cyan)"
 
@@ -120,11 +110,11 @@ script
     label   "Alerte boite chaude a l'arret (DQ200) : repasse en N"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boiteseuil.sh"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boite_seuil.sh"
     label   "Boite chaude : seuil suivant (90, 95, 100, 105, 110 C)"
 
 script
-    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boitedelai.sh"
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boite_delai.sh"
     label   "Boite chaude : delai suivant (10, 20, 30, 60 s a l'arret)"
 
 script

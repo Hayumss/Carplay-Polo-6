@@ -1,4 +1,2 @@
 #!/bin/ksh
-. /tsd/etc/persistence/esd/scripts/rql_common.sh
-titre "Turbo a refroidir"
-change turbo
+ksh /tsd/etc/persistence/esd/scripts/rql_options.sh option alerte_turbo

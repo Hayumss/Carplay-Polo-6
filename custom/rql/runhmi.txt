@@ -1,0 +1,14 @@
+# >>> RQL cockpit
+# Si lancement.sh manque, plante ou refuse, l'interface part comme a l'origine.
+if [ -s /tsd/lib/rql/lancement.sh ]; then
+  RQL_JAR=
+  /bin/ksh /tsd/lib/rql/lancement.sh < /dev/null > /dev/null 2>&1
+  if [ -e /dev/shmem/rql-surveiller ]; then
+    (/bin/ksh /tsd/lib/rql/lancement.sh surveiller) < /dev/null > /dev/null 2>&1 &
+  fi
+  [ -s /dev/shmem/rql-jar ] && read RQL_JAR < /dev/shmem/rql-jar
+  if [ -n "$RQL_JAR" ] && [ -s "$RQL_JAR" ]; then
+    BOOTCLASSPATH="$BOOTCLASSPATH:$RQL_JAR"
+  fi
+fi
+# <<< RQL cockpit
