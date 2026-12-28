@@ -31,9 +31,7 @@ Derrière RQL, il n'y a pas d'entreprise. **Juste un passionné et sa Polo.**
 
 Je teste sur ma propre voiture, et les écrans noirs, c'est moi qui les ai eus. Je pourrais vendre RQL. Je préfère le donner à tout le monde : **pas de pub, pas d'abonnement, rien de bloqué.**
 
-En échange, je ne demande rien. Mais si RQL tourne dans ta voiture et te donne le sourire, un petit don me touche vraiment et m'aide à continuer. **Même 3 €, ça compte.**
-
-**[3 € : un café](https://www.paypal.me/callmehayums/3EUR)** · **[5 € : un kebab](https://www.paypal.me/callmehayums/5EUR)** · **[10 € : un peu d’essence](https://www.paypal.me/callmehayums/10EUR)** · **[20 € : tu es une légende](https://www.paypal.me/callmehayums/20EUR)**
+En échange, je ne demande rien. Mais si RQL tourne dans ta voiture et te donne le sourire, un petit don me touche vraiment et m'aide à continuer. **Chaque don compte.**
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
@@ -174,7 +172,7 @@ Corrigé :
 
 - **Une question, un problème ?** Regarde le [dépannage](docs/depannage.md), puis passe sur le **[Discord](https://discord.gg/gAr964KJsX)**.
 - **Un script sur mesure pour ta Polo ?** J'en fais aussi (payant). Demande sur le Discord.
-- **RQL tourne dans ta voiture ?** Il ne te coûte rien, mais il me prend beaucoup de temps. **[Fais un petit don](https://www.paypal.me/callmehayums)**, même 3 € : ça me touche à chaque fois.
+- **RQL tourne dans ta voiture ?** Il ne te coûte rien, mais il me prend beaucoup de temps. **[Fais un petit don](https://www.paypal.me/callmehayums)** : ça me touche à chaque fois.
 
 [VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit) et [VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit) contiennent la même chose : prends n'importe lequel.
 

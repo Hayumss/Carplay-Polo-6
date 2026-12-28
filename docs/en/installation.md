@@ -52,7 +52,7 @@ Something wrong at step 4? Restart without making it permanent: the radio goes b
 > Once RQL is installed, the RQL menu opens in place of the Green Menu.
 > To get the old one back: **System** → down arrow → **Green menu**.
 
-> **It works? Congratulations!** RQL is free and made by one person. If you like it, **[a small donation](https://www.paypal.me/callmehayums)** really helps me keep going, even €3.
+> **It works? Congratulations!** RQL is free and made by one person. If you like it, **[a small donation](https://www.paypal.me/callmehayums)** really helps me keep going.
 
 ## Change the language
 
