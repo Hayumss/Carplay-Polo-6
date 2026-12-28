@@ -10,12 +10,13 @@
 
 <p align="center">
   <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?fr"><img src="images/essayer.png" alt="Essayer le cockpit en direct" width="520"></a>
+  <br><br>
+  <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="520"></a>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20RQL%202.0-30363D?style=for-the-badge" alt="Télécharger RQL 2.0"></a>
   <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://www.paypal.me/callmehayums"><img src="https://img.shields.io/badge/Faire%20un%20don-30363D?style=for-the-badge&logo=paypal&logoColor=white" alt="Faire un don via PayPal"></a>
 </p>
 
 RQL affiche la carte de ton téléphone (**Waze, Plans, Google Maps**) sur le Virtual Cockpit de la **VW Polo AW**, avec les infos du moteur, des chronos et un menu tactile. C'est **gratuit**.
@@ -23,6 +24,20 @@ RQL affiche la carte de ton téléphone (**Waze, Plans, Google Maps**) sur le Vi
 **[Compatibilité](#compatibilité)** · **[Fonctions](#ce-que-fait-rql)** · **[Installation](docs/installation.md)** · **[Mise à jour](docs/installation.md#mettre-à-jour)** · **[Dépannage](docs/depannage.md)**
 
 <p align="center"><sub>Images faites sur PC avec le vrai affichage de RQL. La carte et les valeurs sont inventées.</sub></p>
+
+## Soutiens le projet
+
+Derrière RQL, il n'y a pas d'entreprise. **Juste un passionné et sa Polo.**
+
+Je teste sur ma propre voiture, et les écrans noirs, c'est moi qui les ai eus. Je pourrais vendre RQL. Je préfère le donner à tout le monde : **pas de pub, pas d'abonnement, rien de bloqué.**
+
+En échange, je ne demande rien. Mais si RQL tourne dans ta voiture et te donne le sourire, un petit don me touche vraiment et m'aide à continuer. **Même 3 €, ça compte.**
+
+**[3 € : un café](https://www.paypal.me/callmehayums/3EUR)** · **[5 € : un kebab](https://www.paypal.me/callmehayums/5EUR)** · **[10 € : un peu d’essence](https://www.paypal.me/callmehayums/10EUR)** · **[20 € : tu es une légende](https://www.paypal.me/callmehayums/20EUR)**
+
+<p align="center">
+  <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
+</p>
 
 ## Compatibilité
 
@@ -159,7 +174,7 @@ Corrigé :
 
 - **Une question, un problème ?** Regarde le [dépannage](docs/depannage.md), puis passe sur le **[Discord](https://discord.gg/gAr964KJsX)**.
 - **Un script sur mesure pour ta Polo ?** J'en fais aussi (payant). Demande sur le Discord.
-- **Le projet t'a aidé ?** RQL est et restera gratuit. Un [don](https://www.paypal.me/callmehayums) libre fait toujours plaisir.
+- **RQL tourne dans ta voiture ?** Il ne te coûte rien, mais il me prend beaucoup de temps. **[Fais un petit don](https://www.paypal.me/callmehayums)**, même 3 € : ça me touche à chaque fois.
 
 [VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit) et [VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit) contiennent la même chose : prends n'importe lequel.
 

@@ -86,12 +86,16 @@ footer p{margin:0;padding:16px 0 28px;max-width:85ch}
  .pieds{align-items:stretch}#frein,#gaz{height:auto;min-height:92px}
 }
 @media(max-width:520px){#menu .ligne small{font-size:calc(17*var(--u))}header p{font-size:15px}.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+nav{flex-wrap:wrap}nav a.don,.soutien .don{background:#ffc439;color:#111827}
+.soutien{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;padding-top:26px;padding-bottom:34px;border-top:1px solid #2c2f36}
+.soutien div{flex:1 1 320px}.soutien p{margin:0;max-width:65ch;color:var(--doux)}
+.soutien .don{min-height:60px;padding:0 32px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600;text-decoration:none;flex:0 1 320px}
 </style>
 </head>
 <body>
 <header><div class="large">
  <h1 data-t="titre">Essaie RQL sans la voiture</h1>
- <nav><button id="langue" lang="en">English</button><a data-t="lien" href="https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit">GitHub</a></nav>
+ <nav><button id="langue" lang="en">English</button><a data-t="lien" href="https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit">GitHub</a><a class="don" data-t="don" href="https://www.paypal.me/callmehayums">Faire un don</a></nav>
  <p data-t="intro">CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo. Touche le menu : le cockpit change tout de suite, comme dans la voiture.</p>
 </div></header>
 <main>
@@ -107,6 +111,7 @@ footer p{margin:0;padding:16px 0 28px;max-width:85ch}
   <p class="aide" data-t="aide">Reste appuyé sur une pédale. Au clavier : flèches haut et bas.</p>
  </section>
 </div>
+<section class="large soutien"><div><h2 data-t="dont">RQL te plaît ? Soutiens-le</h2><p data-t="donp">RQL est gratuit.</p></div><a class="don" data-t="donb" href="https://www.paypal.me/callmehayums">Soutenir le projet</a></section>
 </main>
 <footer><div class="large"><p data-t="pied">Le cockpit est dessiné par le vrai affichage de RQL. La voiture, la carte, la musique et les chiffres sont inventés, et certaines attentes sont raccourcies. Rien n'est envoyé : tout se passe dans ton navigateur.</p></div></footer>
 <script>
@@ -117,7 +122,8 @@ const $=i=>document.getElementById(i);
 const PAGE={
  titre:["Essaie RQL sans la voiture","Try RQL without the car"],
  intro:["CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo. Touche le menu : le cockpit change tout de suite, comme dans la voiture.","CarPlay and Android Auto on the VW Polo Virtual Cockpit. Tap the menu: the cockpit changes right away, just like in the car."],
- lien:["Installer RQL","Get RQL"],situations:["Sur la route","On the road"],conduire:["Conduis","Drive"],frein:["Frein","Brake"],gaz:["Gaz","Gas"],
+ lien:["Installer RQL","Get RQL"],don:["Faire un don","Donate"],dont:["RQL te plaît ? Soutiens-le","Do you like RQL? Support it"],donb:["Soutenir le projet","Support the project"],
+  donp:["Pas d'entreprise derrière, juste un passionné et sa Polo. RQL est gratuit, sans pub et sans abonnement. Un petit don me touche vraiment et m'aide à continuer. Même 3 €, ça compte.","No company behind it, just one enthusiast and a Polo. RQL is free, with no ads and no subscription. A small donation really touches me and helps me keep going. Even €3 counts."],situations:["Sur la route","On the road"],conduire:["Conduis","Drive"],frein:["Frein","Brake"],gaz:["Gaz","Gas"],
  aide:["Reste appuyé sur une pédale. Au clavier : flèches haut et bas.","Hold a pedal down. On a keyboard: up and down arrows."],
  pied:["Le cockpit est dessiné par le vrai affichage de RQL. La voiture, la carte, la musique et les chiffres sont inventés, et certaines attentes sont raccourcies. Rien n'est envoyé : tout se passe dans ton navigateur.","The cockpit is drawn by RQL's real display code. The car, the map, the music and the figures are made up, and some waits are shortened. Nothing is sent: everything runs in your browser."]};
 const SCENES=[

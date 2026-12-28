@@ -51,6 +51,8 @@ Quelque chose ne va pas à l'étape 4 ? Redémarre sans mettre en définitif : l
 > Une fois RQL installé, le menu RQL s'ouvre à la place du Green Menu.
 > Pour retrouver l'ancien : **Système** → flèche du bas → **Menu vert**.
 
+> **Ça marche ? Bravo !** RQL est gratuit et fait par une seule personne. Si ça te plaît, **[un petit don](https://www.paypal.me/callmehayums)** m'aide vraiment à continuer, même 3 €.
+
 ## Changer la langue
 
 Menu RQL → **Cockpit** → flèche du bas → **Langue / Language**. Le menu et le cockpit changent tout de suite.
