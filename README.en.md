@@ -1,13 +1,15 @@
 <p align="right"><a href="README.md">Français</a> · <b>English</b></p>
 
-<h1 align="center">VW Polo: CarPlay and Android Auto<br>on the Virtual Cockpit</h1>
+<h1 align="center">CarPlay and Android Auto navigation<br>on the VW Polo Virtual Cockpit</h1>
+
+<p align="center"><b>Waze, Google Maps and Apple Maps right on the instrument cluster</b><br>Live engine data, power, 0-100 timers, Track mode, parking sensors and a touch menu</p>
 
 <p align="center">
-  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Virtual-Cockpit/essai/?en"><img src="images/en/try-it.gif" alt="Try RQL in your browser: tap the menu, the Virtual Cockpit changes" width="100%"></a>
+  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?en"><img src="images/en/try-it.gif" alt="Try RQL in your browser: tap the menu, the Virtual Cockpit changes" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Virtual-Cockpit/essai/?en"><img src="images/en/try.png" alt="Try the cockpit live" width="520"></a>
+  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?en"><img src="images/en/try.png" alt="Try the cockpit live" width="520"></a>
 </p>
 
 <p align="center">
@@ -159,6 +161,6 @@ Fixed:
 - **A custom script for your Polo?** I make those too (paid). Ask on Discord.
 - **Did the project help you?** RQL is and will stay free. A [donation](https://www.paypal.me/callmehayums) is always welcome.
 
-[VW-Polo-CarPlay-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-CarPlay-Virtual-Cockpit) and [VW-Polo-Android-Auto-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-Android-Auto-Virtual-Cockpit) have the same content: take either one.
+[VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit) and [VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit) have the same content: take either one.
 
 <sub>Not for sale. Independent project, not affiliated with Volkswagen, Apple or Google. You install it at your own risk. MIB STD2 Toolbox licence: <a href="carte-SD/licences">carte-SD/licences</a>.</sub>

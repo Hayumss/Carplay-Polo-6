@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RQL : CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (MIB2)</title>
+<title>Navigation CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (cluster, MIB2) - RQL</title>
 <meta name="description" content="Affiche Waze, Plans ou Google Maps sur le Virtual Cockpit de la VW Polo AW (MIB2 Standard). Gratuit. Essaie le cockpit et le menu RQL dans ton navigateur.">
-<link rel="canonical" href="https://hayumss.github.io/VW-Polo-CarPlay-Virtual-Cockpit/essai/">
-<meta property="og:url" content="https://hayumss.github.io/VW-Polo-CarPlay-Virtual-Cockpit/essai/">
+<link rel="canonical" href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/">
+<meta property="og:url" content="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="RQL : CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (MIB2)">
+<meta property="og:title" content="Navigation CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (cluster, MIB2) - RQL">
 <meta property="og:description" content="Affiche Waze, Plans ou Google Maps sur le Virtual Cockpit de la VW Polo AW (MIB2 Standard). Gratuit. Essaie le cockpit et le menu RQL dans ton navigateur.">
-<meta property="og:image" content="https://raw.githubusercontent.com/Hayumss/VW-Polo-CarPlay-Virtual-Cockpit/main/images/banniere.png">
+<meta property="og:image" content="https://raw.githubusercontent.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/main/images/banniere.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:dark;--ton:#e8202c;--sur:#fff;--fond:#101114;--plan:#1a1c21;--trait:#34373f;--encre:#f2f3f5;--doux:#a9adb8}
@@ -91,7 +91,7 @@ footer p{margin:0;padding:16px 0 28px;max-width:85ch}
 <body>
 <header><div class="large">
  <h1 data-t="titre">Essaie RQL sans la voiture</h1>
- <nav><button id="langue" lang="en">English</button><a data-t="lien" href="https://github.com/Hayumss/VW-Polo-CarPlay-Virtual-Cockpit">GitHub</a></nav>
+ <nav><button id="langue" lang="en">English</button><a data-t="lien" href="https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit">GitHub</a></nav>
  <p data-t="intro">CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo. Touche le menu : le cockpit change tout de suite, comme dans la voiture.</p>
 </div></header>
 <main>
@@ -245,7 +245,7 @@ function annoncer(k,ajout){dernier=k;plus=ajout||"";$("dit").textContent=(plus?D
 function appliquer(){
  const b=new TextEncoder().encode(Object.entries(r).map(([k,v])=>k+"="+v+"\n").join(""));
  new Uint8Array(C.memory.buffer,C.texte(),b.length).set(b);C.regler(b.length);
- document.documentElement.lang=r.langue;document.title=en()?"RQL: CarPlay and Android Auto on the VW Polo Virtual Cockpit (MIB2)":"RQL : CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (MIB2)";
+ document.documentElement.lang=r.langue;document.title=en()?"CarPlay and Android Auto navigation on the VW Polo Virtual Cockpit (cluster, MIB2) - RQL":"Navigation CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (cluster, MIB2) - RQL";
  for(const e of document.querySelectorAll("[data-t]"))e.textContent=PAGE[e.dataset.t][en()];
  $("langue").textContent=en()?"Français":"English";$("langue").lang=en()?"fr":"en";
  document.querySelectorAll("#scenes button").forEach((b,i)=>{b.children[0].textContent=SCENES[i][1][en()];b.children[1].textContent=SCENES[i][2][en()]});

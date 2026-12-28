@@ -1,13 +1,15 @@
 <p align="right"><b>Français</b> · <a href="README.en.md">English</a></p>
 
-<h1 align="center">VW Polo : CarPlay et Android Auto<br>sur le Virtual Cockpit</h1>
+<h1 align="center">Navigation CarPlay et Android Auto<br>sur le Virtual Cockpit de la VW Polo</h1>
+
+<p align="center"><b>Waze, Google Maps et Plans directement sur le compteur (cluster)</b><br>Infos moteur en direct, puissance, chronos 0-100, mode Circuit, radars de stationnement et menu tactile</p>
 
 <p align="center">
-  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Virtual-Cockpit/essai/?fr"><img src="images/essai-anime.gif" alt="Essaie RQL dans ton navigateur : touche le menu, le Virtual Cockpit change" width="100%"></a>
+  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?fr"><img src="images/essai-anime.gif" alt="Essaie RQL dans ton navigateur : touche le menu, le Virtual Cockpit change" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Virtual-Cockpit/essai/?fr"><img src="images/essayer.png" alt="Essayer le cockpit en direct" width="520"></a>
+  <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?fr"><img src="images/essayer.png" alt="Essayer le cockpit en direct" width="520"></a>
 </p>
 
 <p align="center">
@@ -159,6 +161,6 @@ Corrigé :
 - **Un script sur mesure pour ta Polo ?** J'en fais aussi (payant). Demande sur le Discord.
 - **Le projet t'a aidé ?** RQL est et restera gratuit. Un [don](https://www.paypal.me/callmehayums) libre fait toujours plaisir.
 
-[VW-Polo-CarPlay-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-CarPlay-Virtual-Cockpit) et [VW-Polo-Android-Auto-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-Android-Auto-Virtual-Cockpit) contiennent la même chose : prends n'importe lequel.
+[VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit) et [VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit](https://github.com/Hayumss/VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit) contiennent la même chose : prends n'importe lequel.
 
 <sub>Pas de vente. Projet indépendant, sans lien avec Volkswagen, Apple ou Google. Tu l'installes sous ta responsabilité. Licence de la MIB STD2 Toolbox : <a href="carte-SD/licences">carte-SD/licences</a>.</sub>
