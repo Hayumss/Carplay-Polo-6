@@ -1,0 +1,36 @@
+RQL - CarPlay et Android Auto sur le Virtual Cockpit (VW Polo AW, MIB2 Standard)
+================================================================================
+
+Versions d'autoradio acceptees : P0478T et P0480T. Toute autre est refusee sans rien changer.
+
+MISE A JOUR (tu as deja RQL_menu)
+  1. Contact mis, carte dans SD1. Green Menu -> MIB STD2 Toolbox -> Customization -> RQL_menu
+     -> "MISE A JOUR depuis la carte SD".
+  2. "Redemarrer l'autoradio". Ce demarrage est un ESSAI.
+  3. Branche le telephone et verifie que tout marche.
+  4. Attends 1 minute, puis "Mettre en definitif".
+  Tes reglages et tes records sont gardes. Rien a desinstaller avant.
+  Si quelque chose ne va pas a l'etape 3 : redemarre, l'autoradio revient d'origine.
+
+LE MENU RQL
+  Une fois RQL en marche, ouvre le Green Menu comme d'habitude : le menu RQL apparait a sa place, sur
+  l'ecran central, au doigt. Tout y est, meme la mise a jour (Systeme).
+  Le vrai Green Menu, avec la toolbox : Systeme -> fleche du bas -> Menu vert.
+  Langue : Cockpit -> fleche du bas -> Langue / Language.
+
+PREMIERE FOIS
+  1. Carte en FAT32, 32 Go au plus. Decompresse le paquet a la RACINE de la carte.
+  2. Bouton MENU 10 secondes -> Testmode -> Software update -> carte SD
+     -> "MIBStd2_Online_Approval". L'autoradio redemarre tout seul.
+  3. Green Menu -> MIB STD2 Toolbox -> Customization -> GreenMenu
+     -> "Copy custom Green Engineering Menu screens and scripts to unit".
+  4. Ferme et rouvre le Green Menu, puis fais comme pour une mise a jour.
+
+EN CAS DE PROBLEME
+  - Mets un fichier vide nomme rql-arret (sans .txt) sur une carte SD : RQL s'arrete. S'il est la
+    pendant un demarrage, il faut refaire la mise a jour pour remettre RQL.
+  - RQL_avance -> "Enregistrer un diagnostic", puis envoie tout le dossier rql-diagnostic-...
+  - Tout enlever : RQL_avance -> "TOUT DESINSTALLER", puis redemarre.
+
+Les fichiers d'origine de l'autoradio sont copies dans le dossier rql-origine de la carte.
+MIB STD2 Toolbox : licence dans le dossier "licences".

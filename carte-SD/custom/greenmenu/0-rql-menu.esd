@@ -1,0 +1,146 @@
+screen RQL_menu Customization
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_mise_a_jour.sh"
+    label   "MISE A JOUR depuis la carte SD (installe aussi la premiere fois)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/util_reboot.sh"
+    label   "Redemarrer l'autoradio"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Ensuite : branche le telephone, verifie que tout marche, attends 1 minute, puis :"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_definitif.sh"
+    label   "Tout marche ? Mettre en definitif"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_etat.sh"
+    label   "Etat et cases cochees"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   ""
+    poll    0
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Profils en un clic (actif tout de suite) :"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_quotidien.sh"
+    label   "Profil Quotidien (infos moteur, musique, resume)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_run.sh"
+    label   "Profil Run (mode sport, chronos, courbe de puissance)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_circuit.sh"
+    label   "Profil Circuit (chronos et moteur, sans la carte)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_profil_minimal.sh"
+    label   "Profil Minimal (juste la carte)"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   ""
+    poll    0
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Options - reste appuye pour cocher / decocher :"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_telephones.sh"
+    label   "Telephones : choix suivant (CarPlay ou Android Auto)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_compte_tours.sh"
+    label   "Compte-tours en haut du cockpit"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_infos.sh"
+    label   "Infos moteur a gauche (huiles, eau, couple, turbo, batterie)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_musique.sh"
+    label   "Musique a droite (pochette, titre, artiste)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_fleches.sh"
+    label   "Fleches de direction a droite (Plans et Google Maps, pas Waze)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_run.sh"
+    label   "Mode sport (puissance, chronos 0-100 / 100-200, G, temperatures)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_circuit.sh"
+    label   "Mode circuit (chronos, tout l'ecran)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zone_rouge.sh"
+    label   "Zone rouge plus basse tant que l'huile est froide"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_resume.sh"
+    label   "Resume du trajet quand tu passes sur P"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_records.sh"
+    label   "Mes records a cote du resume (vitesse, 0 a 100, eco)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_capteurs.sh"
+    label   "Capteurs de parking (a l'essai : chiffres a verifier)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_couleur.sh"
+    label   "Couleur suivante (rouge, bleu, blanc, orange, violet, vert, cyan)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_langue.sh"
+    label   "Langue / Language (francais, English)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boite.sh"
+    label   "Alerte boite chaude a l'arret (DQ200) : repasse en N"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boite_seuil.sh"
+    label   "Boite chaude : seuil suivant (90, 95, 100, 105, 110 C)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_boite_delai.sh"
+    label   "Boite chaude : delai suivant (10, 20, 30, 60 s a l'arret)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_turbo.sh"
+    label   "Turbo a refroidir avant de couper (compte a rebours sur P)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_accueil.sh"
+    label   "Accueil anime quand CarPlay demarre"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_image.sh"
+    label   "Image nette (decoche si le bas de la carte se coupe)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_carte.sh"
+    label   "Carte du telephone (sinon fleches d'origine)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_fluidite.sh"
+    label   "Fluidite maxi, 25 images/s (sinon 20)"
+
+script
+    value   sys 1 0x0100 "/tsd/etc/persistence/esd/scripts/rql_opt_zoom.sh"
+    label   "Zoom arriere x1,25"
