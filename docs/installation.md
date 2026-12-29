@@ -4,6 +4,9 @@
 
 [Retour à l'accueil](../README.md)
 
+> [!IMPORTANT]
+> **Il faut la navigation d'origine Volkswagen dans la voiture.** Sans le GPS d'origine sur l'écran central, RQL ne peut rien afficher sur le Virtual Cockpit. CarPlay ou Android Auto seul ne suffit pas.
+
 - [Préparer la carte SD](#préparer-la-carte-sd)
 - [Première installation](#première-installation)
 - [Mettre à jour](#mettre-à-jour)

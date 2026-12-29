@@ -4,6 +4,9 @@
 
 [Back to the home page](../../README.en.md)
 
+> [!IMPORTANT]
+> **Your car must have the original Volkswagen navigation.** Without the factory sat nav on the centre screen, RQL cannot show anything on the Virtual Cockpit. CarPlay or Android Auto alone is not enough.
+
 - [Prepare the SD card](#prepare-the-sd-card)
 - [First installation](#first-installation)
 - [Update](#update)

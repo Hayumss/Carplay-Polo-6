@@ -21,6 +21,9 @@
 
 RQL shows your phone's map (**Waze, Apple Maps, Google Maps**) on the Virtual Cockpit of the **VW Polo AW**, with engine info, timers and a touch menu. It is **free**.
 
+> [!IMPORTANT]
+> **Your car must have the original Volkswagen navigation.** Without the factory sat nav on the centre screen, RQL cannot show anything on the Virtual Cockpit. CarPlay or Android Auto alone is not enough.
+
 **[Compatibility](#compatibility)** · **[Features](#what-rql-does)** · **[Installation](docs/en/installation.md)** · **[Update](docs/en/installation.md#update)** · **[Troubleshooting](docs/en/troubleshooting.md)**
 
 <p align="center"><sub>Pictures made on a PC with RQL's real display code. The map and the figures are made up.</sub></p>
@@ -42,7 +45,8 @@ I ask for nothing in return. But if RQL runs in your car and makes you smile, a 
 | | You need |
 |---|---|
 | **Car** | VW Polo 6 (AW) with Virtual Cockpit, roughly 2018 to 2021 |
-| **Radio** | MIB2 Standard with navigation, version `P0478T` or `P0480T` |
+| **Navigation** | **Original Volkswagen navigation, required** |
+| **Radio** | MIB2 Standard, version `P0478T` or `P0480T` |
 | **Phone** | iPhone (CarPlay) or Android (Android Auto) |
 | **Connection** | USB cable, straight into the car's port |
 | **SD card** | 32 GB at most, FAT32, empty |
