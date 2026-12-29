@@ -44,8 +44,11 @@ I ask for nothing in return. But if RQL runs in your car and makes you smile, a 
 | **Car** | VW Polo 6 (AW) with Virtual Cockpit, roughly 2018 to 2021 |
 | **Radio** | MIB2 Standard with navigation, version `P0478T` or `P0480T` |
 | **Phone** | iPhone (CarPlay) or Android (Android Auto) |
+| **Connection** | USB cable, straight into the car's port |
 | **SD card** | 32 GB at most, FAT32, empty |
 | **First time only** | VCDS, its cable and a PC, to turn on the Green Menu |
+
+> **No wireless dongle.** The small adapters sold on Amazon and elsewhere to get wireless CarPlay or Android Auto are not compatible. Unplug the dongle and connect your phone with a cable.
 
 **MIB3** is not compatible. Not sure about your version? RQL checks it before installing and refuses any other without changing anything.
 

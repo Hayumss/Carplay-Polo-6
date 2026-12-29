@@ -44,8 +44,11 @@ En échange, je ne demande rien. Mais si RQL tourne dans ta voiture et te donne 
 | **Voiture** | VW Polo 6 (AW) avec Virtual Cockpit, environ 2018 à 2021 |
 | **Autoradio** | MIB2 Standard avec navigation, version `P0478T` ou `P0480T` |
 | **Téléphone** | iPhone (CarPlay) ou Android (Android Auto) |
+| **Branchement** | Câble USB, directement sur la prise de la voiture |
 | **Carte SD** | 32 Go au plus, en FAT32, vide |
 | **Première fois** | VCDS, son câble et un PC, pour activer le Green Menu |
+
+> **Pas de boîtier sans fil.** Les petits adaptateurs (dongles) vendus sur Amazon et ailleurs pour avoir CarPlay ou Android Auto sans fil ne sont pas compatibles. Débranche le boîtier et relie ton téléphone avec un câble.
 
 Le **MIB3** n'est pas compatible. Un doute sur ta version ? RQL la vérifie avant d'installer et refuse les autres sans rien changer.
 
