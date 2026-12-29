@@ -8,9 +8,9 @@
 <link rel="canonical" href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/">
 <meta property="og:url" content="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Navigation CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (cluster, MIB2) - RQL">
-<meta property="og:description" content="Affiche Waze, Plans ou Google Maps sur le Virtual Cockpit de la VW Polo AW (MIB2 Standard). Gratuit. Essaie le cockpit et le menu RQL dans ton navigateur.">
-<meta property="og:image" content="https://raw.githubusercontent.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/main/images/banniere.png">
+<meta property="og:title" content="CarPlay and Android Auto navigation on the VW Polo Virtual Cockpit - RQL">
+<meta property="og:description" content="Waze, Apple Maps or Google Maps on the Virtual Cockpit of the VW Polo AW (MIB2 Standard). Free. Try it in your browser, in English or French.">
+<meta property="og:image" content="https://raw.githubusercontent.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/main/images/en/banner.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:dark;--ton:#e8202c;--sur:#fff;--fond:#101114;--plan:#1a1c21;--trait:#34373f;--encre:#f2f3f5;--doux:#a9adb8}
@@ -25,7 +25,10 @@ header .large{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;paddin
 h1{font-size:clamp(24px,2.6vw,36px);line-height:1.1;margin:0;font-weight:600;flex:1 1 320px}
 header p{margin:0;color:var(--doux);flex:1 1 100%;order:3;max-width:70ch}
 nav{display:flex;gap:8px}
-nav button,nav a{min-height:44px;padding:0 16px;border-radius:8px;background:var(--plan);display:flex;align-items:center;text-decoration:none}
+.langues{display:flex;padding:4px;gap:4px;border-radius:12px;background:#050506;border:1px solid #6b7180}
+.langues button{min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;text-align:center;flex:1}
+.langues [aria-pressed=true]{background:#fff;color:#111}
+nav a{min-height:44px;padding:0 16px;border-radius:8px;background:var(--plan);display:flex;align-items:center;text-decoration:none}
 nav a{background:var(--ton);color:var(--sur)}
 .planche{background:linear-gradient(#24262c,#16171b);border-block:1px solid #2c2f36}
 .poste{display:grid;grid-template-columns:minmax(0,1.61fr) minmax(0,1fr);gap:clamp(14px,2vw,34px);padding-top:clamp(12px,2.4vw,34px);padding-bottom:clamp(14px,2.4vw,34px);align-items:center}
@@ -78,6 +81,7 @@ h2{font-size:20px;margin:0 0 12px;font-weight:600}
 footer{border-top:1px solid #2c2f36;color:var(--doux);font-size:14px}
 footer p{margin:0;padding:16px 0 28px;max-width:85ch}
 @media(max-width:900px){
+ .langues{order:-1;flex:1 1 100%}
  .poste,.conduite{grid-template-columns:minmax(0,1fr)}
  .planche,.poste{display:contents}
  .colle{position:sticky;top:0;z-index:2;background:var(--fond);padding:8px 8px 20px}
@@ -95,7 +99,8 @@ nav{flex-wrap:wrap}nav a.don,.soutien .don{background:#ffc439;color:#111827}
 <body>
 <header><div class="large">
  <h1 data-t="titre">Essaie RQL sans la voiture</h1>
- <nav><button id="langue" lang="en">English</button><a data-t="lien" href="https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit">GitHub</a><a class="don" data-t="don" href="https://www.paypal.me/callmehayums">Faire un don</a></nav>
+ <div class="langues" role="group" aria-label="Langue / Language"><button id="fr" lang="fr">Français</button><button id="en" lang="en">English</button></div>
+ <nav><a data-t="lien" href="https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit">GitHub</a><a class="don" data-t="don" href="https://www.paypal.me/callmehayums">Faire un don</a></nav>
  <p data-t="intro">CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo. Touche le menu : le cockpit change tout de suite, comme dans la voiture.</p>
 </div></header>
 <main>
@@ -253,7 +258,7 @@ function appliquer(){
  new Uint8Array(C.memory.buffer,C.texte(),b.length).set(b);C.regler(b.length);
  document.documentElement.lang=r.langue;document.title=en()?"CarPlay and Android Auto navigation on the VW Polo Virtual Cockpit (cluster, MIB2) - RQL":"Navigation CarPlay et Android Auto sur le Virtual Cockpit de la VW Polo (cluster, MIB2) - RQL";
  for(const e of document.querySelectorAll("[data-t]"))e.textContent=PAGE[e.dataset.t][en()];
- $("langue").textContent=en()?"Français":"English";$("langue").lang=en()?"fr":"en";
+ for(const k of ["fr","en"])$(k).setAttribute("aria-pressed",r.langue===k);
  document.querySelectorAll("#scenes button").forEach((b,i)=>{b.children[0].textContent=SCENES[i][1][en()];b.children[1].textContent=SCENES[i][2][en()]});
  annoncer(dernier,plus);dessiner();
 }
@@ -271,7 +276,7 @@ function lancer(k){
  dernier=k;plus=a;appliquer();
 }
 for(const [k] of SCENES){const b=document.createElement("button");b.type="button";b.id="s-"+k;b.append(document.createElement("b"),document.createElement("small"));b.onclick=()=>lancer(k);$("scenes").append(b)}
-$("langue").onclick=()=>{r.langue=en()?"fr":"en";appliquer()};
+for(const k of ["fr","en"])$(k).onclick=()=>{r.langue=k;try{history.replaceState(null,"","?"+k)}catch(_){}appliquer()};
 $("p").onclick=()=>lancer("p");$("d").onclick=()=>{C.faire(3,0);annoncer("d")};
 const pedale=(id,n)=>{const b=$(id),f=v=>{C.faire(n,v);b.classList.toggle("appui",!!v)};
  b.onpointerdown=e=>{try{b.setPointerCapture(e.pointerId)}catch(_){}f(1)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>f(0);b.oncontextmenu=e=>e.preventDefault();
