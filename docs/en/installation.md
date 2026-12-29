@@ -1,3 +1,5 @@
+<p align="right"><a href="../installation.md"><img src="https://img.shields.io/badge/Lire%20en%20fran%C3%A7ais-1F6FEB?style=for-the-badge" alt="Lire en français"></a></p>
+
 # Installing RQL
 
 [Back to the home page](../../README.en.md)

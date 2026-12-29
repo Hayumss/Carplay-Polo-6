@@ -1,3 +1,5 @@
+<p align="right"><a href="en/troubleshooting.md"><img src="https://img.shields.io/badge/Read%20in%20English-1F6FEB?style=for-the-badge" alt="Read in English"></a></p>
+
 # Dépannage
 
 [Retour à l'accueil](../README.md)
