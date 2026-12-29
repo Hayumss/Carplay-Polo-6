@@ -7,12 +7,22 @@
 > [!IMPORTANT]
 > **Your car must have the original Volkswagen navigation.** Without the factory sat nav on the centre screen, RQL cannot show anything on the Virtual Cockpit. CarPlay or Android Auto alone is not enough.
 
+- [Find your version](#find-your-version)
 - [Prepare the SD card](#prepare-the-sd-card)
 - [First installation](#first-installation)
 - [Update](#update)
 - [Change the language](#change-the-language)
 - [Change the phone](#change-the-phone)
 - [Uninstall](#uninstall)
+
+## Find your version
+
+1. Turn the ignition and the radio on.
+2. Hold **MENU** for 10 to 20 seconds, until a new menu opens.
+3. Open **Software versions** (the name can change a little with the car's language).
+4. Look at the end of the line starting with `MST2_`, for example `MST2_EU_VW_ZR_P0478T`.
+
+RQL works with **`P0478T`** and **`P0480T`**. You have another version? Do not install, and send it on **[Discord](https://discord.gg/gAr964KJsX)**.
 
 ## Prepare the SD card
 

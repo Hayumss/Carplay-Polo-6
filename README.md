@@ -46,7 +46,7 @@ En échange, je ne demande rien. Mais si RQL tourne dans ta voiture et te donne 
 |---|---|
 | **Voiture** | VW Polo 6 (AW) avec Virtual Cockpit, environ 2018 à 2021 |
 | **Navigation** | **Navigation d'origine Volkswagen, obligatoire** |
-| **Autoradio** | MIB2 Standard, version `P0478T` ou `P0480T` |
+| **Autoradio** | MIB2 Standard, version `P0478T` ou `P0480T` ([où la trouver](docs/installation.md#trouver-ta-version)) |
 | **Téléphone** | iPhone (CarPlay) ou Android (Android Auto) |
 | **Branchement** | Câble USB, directement sur la prise de la voiture |
 | **Carte SD** | 32 Go au plus, en FAT32, vide |

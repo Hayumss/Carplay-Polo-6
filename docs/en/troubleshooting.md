@@ -6,7 +6,7 @@
 
 | Problem | What to do |
 |---|---|
-| **Installation refused: version not compatible** | RQL only accepts `P0478T` and `P0480T`. Nothing was changed. |
+| **Installation refused: version not compatible** | RQL only accepts `P0478T` and `P0480T` ([find your version](installation.md#find-your-version)). Nothing was changed. |
 | **Installation refused: "dual navigation"** | Green Menu → MIB STD2 Toolbox → Customization → Navigation → **Disable dual navigation**. Restart, then try again. |
 | **Installation refused: damaged file** | Format the SD card, unzip the package again, then try again. |
 | **No UPDATE button** | The card menu is not copied yet. Do steps 3 and 4 of the [first installation](installation.md#first-installation) again. |

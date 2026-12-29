@@ -46,7 +46,7 @@ I ask for nothing in return. But if RQL runs in your car and makes you smile, a 
 |---|---|
 | **Car** | VW Polo 6 (AW) with Virtual Cockpit, roughly 2018 to 2021 |
 | **Navigation** | **Original Volkswagen navigation, required** |
-| **Radio** | MIB2 Standard, version `P0478T` or `P0480T` |
+| **Radio** | MIB2 Standard, version `P0478T` or `P0480T` ([where to find it](docs/en/installation.md#find-your-version)) |
 | **Phone** | iPhone (CarPlay) or Android (Android Auto) |
 | **Connection** | USB cable, straight into the car's port |
 | **SD card** | 32 GB at most, FAT32, empty |

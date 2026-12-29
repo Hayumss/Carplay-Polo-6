@@ -7,12 +7,22 @@
 > [!IMPORTANT]
 > **Il faut la navigation d'origine Volkswagen dans la voiture.** Sans le GPS d'origine sur l'écran central, RQL ne peut rien afficher sur le Virtual Cockpit. CarPlay ou Android Auto seul ne suffit pas.
 
+- [Trouver ta version](#trouver-ta-version)
 - [Préparer la carte SD](#préparer-la-carte-sd)
 - [Première installation](#première-installation)
 - [Mettre à jour](#mettre-à-jour)
 - [Changer la langue](#changer-la-langue)
 - [Changer de téléphone](#changer-de-téléphone)
 - [Désinstaller](#désinstaller)
+
+## Trouver ta version
+
+1. Mets le contact et allume l'autoradio.
+2. Reste appuyé sur **MENU** pendant 10 à 20 secondes, jusqu'à ce qu'un nouveau menu s'ouvre.
+3. Ouvre **Versions logiciel** (le nom peut changer un peu selon la langue de la voiture).
+4. Regarde la fin de la ligne qui commence par `MST2_`, par exemple `MST2_EU_VW_ZR_P0478T`.
+
+RQL marche avec **`P0478T`** et **`P0480T`**. Tu as une autre version ? N'installe pas, et envoie-la sur le **[Discord](https://discord.gg/gAr964KJsX)**.
 
 ## Préparer la carte SD
 
