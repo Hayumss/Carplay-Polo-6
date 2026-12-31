@@ -12,11 +12,12 @@
   <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?en"><img src="images/en/try.png" alt="Try the cockpit live" width="520"></a>
   <br><br>
   <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="520"></a>
+  <br><br>
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/en/discord.png" alt="A question or a problem? Come to Discord" width="520"></a>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download%20RQL%202.0-30363D?style=for-the-badge" alt="Download RQL 2.0"></a>
-  <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 RQL shows your phone's map (**Waze, Apple Maps, Google Maps**) on the Virtual Cockpit of the **VW Polo AW**, with engine info, timers and a touch menu. It is **free**.
@@ -38,6 +39,14 @@ I ask for nothing in return. But if RQL runs in your car and makes you smile, a 
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="400"></a>
+</p>
+
+## A question, a problem?
+
+**Come to Discord.** That's where I answer and help. Tell me your car, your radio version and what you see, with a photo if you can.
+
+<p align="center">
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/en/discord.png" alt="A question or a problem? Come to Discord" width="400"></a>
 </p>
 
 ## Compatibility

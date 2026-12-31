@@ -12,11 +12,12 @@
   <a href="https://hayumss.github.io/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/essai/?fr"><img src="images/essayer.png" alt="Essayer le cockpit en direct" width="520"></a>
   <br><br>
   <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="520"></a>
+  <br><br>
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/discord.png" alt="Une question, un problème ? Viens sur le Discord" width="520"></a>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20RQL%202.0-30363D?style=for-the-badge" alt="Télécharger RQL 2.0"></a>
-  <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 RQL affiche la carte de ton téléphone (**Waze, Plans, Google Maps**) sur le Virtual Cockpit de la **VW Polo AW**, avec les infos du moteur, des chronos et un menu tactile. C'est **gratuit**.
@@ -38,6 +39,14 @@ En échange, je ne demande rien. Mais si RQL tourne dans ta voiture et te donne 
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
+</p>
+
+## Une question, un problème ?
+
+**Viens sur le Discord.** C'est là que je réponds et que j'aide. Dis ta voiture, la version de ton autoradio et ce que tu vois, avec une photo si tu peux.
+
+<p align="center">
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/discord.png" alt="Une question, un problème ? Viens sur le Discord" width="400"></a>
 </p>
 
 ## Compatibilité

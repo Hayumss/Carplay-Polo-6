@@ -4,6 +4,12 @@
 
 [Retour à l'accueil](../README.md)
 
+<p align="center">
+  <a href="https://discord.gg/gAr964KJsX"><img src="../images/discord.png" alt="Une question, un problème ? Viens sur le Discord" width="400"></a>
+</p>
+
+Tu ne trouves pas ta réponse ici ? **Passe sur le Discord**, je t'aide là-bas.
+
 | Problème | Quoi faire |
 |---|---|
 | **Installation refusée : version non compatible** | RQL accepte seulement `P0478T` et `P0480T` ([trouver ta version](installation.md#trouver-ta-version)). Rien n'a été modifié. |
